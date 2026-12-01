@@ -40,7 +40,7 @@ liveUrl:
 recordingUrl:
 status: Accepted
 isInformed: true
-isConfirmed: false
+isConfirmed: true
 track: Workshop
 slug: hands-on-spring-ai
 
