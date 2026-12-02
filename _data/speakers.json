@@ -180,6 +180,66 @@
     "categories": []
   },
   {
+    "id": "ebbc68f8-2a9d-456c-86e1-7fa3e9a9431f",
+    "firstName": "Akihiro",
+    "lastName": "Nishikawa",
+    "fullName": "Akihiro Nishikawa",
+    "bio": "Aki loves A JVM/GraalVM and JVM based open-source technologies, and also a board member of JJUG (Japan Java Users Group). As a Cloud Solution Architect in Microsoft, he has been helping customers solve their technical challenges with his expertise in application development (containers, PaaS, DevOps, and so on) and application integration (iPaaS such as system/business process orchestration, API management, and EDI).",
+    "tagLine": "Cloud Solution Architect, Microsoft",
+    "profilePicture": "https://cdn.sessionize.com/image/ea04-400o400o1-WCTZhaEu2pUeycWEqkDYhk.jpg",
+    "sessions": [
+      {
+        "id": 1336764,
+        "name": "The AI Incident Postmortem: Reconstructing Decisions in Java Systems"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [
+      {
+        "id": 139835,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Microsoft",
+        "sort": 17,
+        "answerExtra": null
+      },
+      {
+        "id": 139839,
+        "question": "Twitter handle with @ ex: @prpatel",
+        "questionType": "Short_Text",
+        "answer": "@logico_jp",
+        "sort": 21,
+        "answerExtra": null
+      },
+      {
+        "id": 139842,
+        "question": "LinkedIn URL",
+        "questionType": "Short_Text",
+        "answer": "https://www.linkedin.com/in/anishi1222/",
+        "sort": 22,
+        "answerExtra": null
+      },
+      {
+        "id": 139843,
+        "question": "Bluesky handle",
+        "questionType": "Short_Text",
+        "answer": "@logico-jp.dev",
+        "sort": 23,
+        "answerExtra": null
+      },
+      {
+        "id": 139845,
+        "question": "Company Logo",
+        "questionType": "File_upload",
+        "answer": null,
+        "sort": 25,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
     "id": "8cf71d19-88b3-4467-bbfa-677c3dc0a615",
     "firstName": "Angel",
     "lastName": "Banks",
@@ -295,6 +355,126 @@
         "answer": null,
         "sort": 25,
         "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "781d5601-1f81-4d31-940c-e54f12b2de6b",
+    "firstName": "Anthony",
+    "lastName": "Dahanne",
+    "fullName": "Anthony Dahanne",
+    "bio": "Software Developer for 20 years, my favorite topics are containerization, security, building tools, Continuous Integration and core Java development.\r\nSoftware Engineer at HeroDevs, I work on patching and releasing EOL OSS Java and Spring projects.\r\nI'm also a maintainer of the Paketo Java buildpacks.\r\nWhen in Montréal, come to the JUG or CNCF meetups and we'll chat!",
+    "tagLine": "Software Engineer at HeroDevs",
+    "profilePicture": "https://cdn.sessionize.com/image/b739-400o400o1-E6FFv2ApzJpbxof86caEg4.jpg",
+    "sessions": [
+      {
+        "id": 1347263,
+        "name": "The New CVE Lifecycle: How LLMs are Breaking and Patching Java Apps"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [
+      {
+        "id": 139835,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "HeroDevs",
+        "sort": 17,
+        "answerExtra": null
+      },
+      {
+        "id": 139839,
+        "question": "Twitter handle with @ ex: @prpatel",
+        "questionType": "Short_Text",
+        "answer": null,
+        "sort": 21,
+        "answerExtra": null
+      },
+      {
+        "id": 139842,
+        "question": "LinkedIn URL",
+        "questionType": "Short_Text",
+        "answer": "https://ca.linkedin.com/in/anthonydahanne",
+        "sort": 22,
+        "answerExtra": null
+      },
+      {
+        "id": 139843,
+        "question": "Bluesky handle",
+        "questionType": "Short_Text",
+        "answer": "anthony.dahanne.net",
+        "sort": 23,
+        "answerExtra": null
+      },
+      {
+        "id": 139845,
+        "question": "Company Logo",
+        "questionType": "File_upload",
+        "answer": "https://sessionize.com/download/ihtakpew~9UDUUize6c3YrJEGxytr4n.png~herodevs-gradient-light-mode.png",
+        "sort": 25,
+        "answerExtra": "HeroDevs-Gradient-Light Mode.png"
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "f58eda10-92dc-41a0-ac4a-b1a9f2bd7e97",
+    "firstName": "Anton",
+    "lastName": "Arhipov",
+    "fullName": "Anton Arhipov",
+    "bio": "Anton is a Developer Advocate at JetBrains, where he focuses on IntelliJ IDEA and the intersection of AI agents and developer tooling. A Java Champion since 2014 with a background in server-side development, he has spent over a decade building tools and content for developers. These days, you'll find him speaking at conferences, exploring agentic workflows, and looking for ways to make the development experience smarter and more enjoyable.",
+    "tagLine": "Developer Advocate, JetBrains",
+    "profilePicture": "https://cdn.sessionize.com/image/706d-400o400o1-DetNfUC6HLw7aZZrgSVsoK.jpg",
+    "sessions": [
+      {
+        "id": 1346945,
+        "name": "Panel: Do you really need an IDE?"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [
+      {
+        "id": 139835,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "JetBrains",
+        "sort": 17,
+        "answerExtra": null
+      },
+      {
+        "id": 139839,
+        "question": "Twitter handle with @ ex: @prpatel",
+        "questionType": "Short_Text",
+        "answer": "@antonarhipov",
+        "sort": 21,
+        "answerExtra": null
+      },
+      {
+        "id": 139842,
+        "question": "LinkedIn URL",
+        "questionType": "Short_Text",
+        "answer": "https://www.linkedin.com/in/antonarhipov",
+        "sort": 22,
+        "answerExtra": null
+      },
+      {
+        "id": 139843,
+        "question": "Bluesky handle",
+        "questionType": "Short_Text",
+        "answer": null,
+        "sort": 23,
+        "answerExtra": null
+      },
+      {
+        "id": 139845,
+        "question": "Company Logo",
+        "questionType": "File_upload",
+        "answer": "https://sessionize.com/download/sralceb~Bj1cDJijzTTqpVLiF3Zs53.png~jetbrains.png",
+        "sort": 25,
+        "answerExtra": "jetbrains.png"
       }
     ],
     "categories": []
@@ -424,6 +604,66 @@
     "categories": []
   },
   {
+    "id": "54bcfba7-ded3-4820-84dc-c93ec03c9e40",
+    "firstName": "Blaize",
+    "lastName": "Stewart",
+    "fullName": "Blaize Stewart",
+    "bio": "Blaize is a Microsoft MVP and has been interested in software development since childhood and wrote his first software while still in high school. Since that time, Blaize has had broad experience in all things IT ranging from a network administrator to a software architect and everything in between.",
+    "tagLine": "AVP, AI and Enterprise Architecture at GBLI -- Microsoft AI MVP",
+    "profilePicture": "https://cdn.sessionize.com/image/3a22-400o400o1-TKYF55fT9fGDDjCbWuDnso.jpg",
+    "sessions": [
+      {
+        "id": 1331351,
+        "name": "One Model to Rule Them All Is Terrible Architecture"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [
+      {
+        "id": 139835,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "GBLI",
+        "sort": 17,
+        "answerExtra": null
+      },
+      {
+        "id": 139839,
+        "question": "Twitter handle with @ ex: @prpatel",
+        "questionType": "Short_Text",
+        "answer": "theonemule",
+        "sort": 21,
+        "answerExtra": null
+      },
+      {
+        "id": 139842,
+        "question": "LinkedIn URL",
+        "questionType": "Short_Text",
+        "answer": "https://www.linkedin.com/in/techonfire/",
+        "sort": 22,
+        "answerExtra": null
+      },
+      {
+        "id": 139843,
+        "question": "Bluesky handle",
+        "questionType": "Short_Text",
+        "answer": null,
+        "sort": 23,
+        "answerExtra": null
+      },
+      {
+        "id": 139845,
+        "question": "Company Logo",
+        "questionType": "File_upload",
+        "answer": null,
+        "sort": 25,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
     "id": "0bbdbd49-49d5-4418-9e3f-5df6968288ae",
     "firstName": "Brayan",
     "lastName": "Muñoz V.",
@@ -479,6 +719,66 @@
         "answer": "https://sessionize.com/download/ipyabzew~LACzPYMTHD564j3kPqXrSR.png~logo-dominicana-jug-sin-label.png",
         "sort": 25,
         "answerExtra": "logo-dominicana-jug-sin-label.png"
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "4deee821-d54c-4f81-a909-07a61689e41e",
+    "firstName": "Brian",
+    "lastName": "Sam-Bodden",
+    "fullName": "Brian Sam-Bodden",
+    "bio": "Brian Sam-Bodden is currently the Head Chief Scientist at Integrallis Software and a former Principal Applied AI Engineer at Redis as well as an author, instructor, speaker, developer advocate, open-source contributor, and Java Champion who has spent over thirty years crafting software systems. He holds dual bachelor’s degrees from Ohio Wesleyan University in computer science and physics and a Master's in Artificial Intelligence and Data Science from Harvard. Brian is a frequent speaker at user groups and conferences nationally and abroad and is the author of “Beginning POJOs”, co-author of the “Enterprise Java Development on a Budget”, and a contributor to O'Reilly's “97 Things Every Project Manager Should Know”.",
+    "tagLine": "Chief Scientist at Integrallis Software",
+    "profilePicture": "https://cdn.sessionize.com/image/c5dd-400o400o1-9cDNWUoBRpMFB1cHCSfVyA.jpg",
+    "sessions": [
+      {
+        "id": 1333727,
+        "name": "Cost-free local inference and intelligent routing in the Java VM"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [
+      {
+        "id": 139835,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Integrallis Software",
+        "sort": 17,
+        "answerExtra": null
+      },
+      {
+        "id": 139839,
+        "question": "Twitter handle with @ ex: @prpatel",
+        "questionType": "Short_Text",
+        "answer": "@bsbodden",
+        "sort": 21,
+        "answerExtra": null
+      },
+      {
+        "id": 139842,
+        "question": "LinkedIn URL",
+        "questionType": "Short_Text",
+        "answer": "https://www.linkedin.com/in/sambodden/",
+        "sort": 22,
+        "answerExtra": null
+      },
+      {
+        "id": 139843,
+        "question": "Bluesky handle",
+        "questionType": "Short_Text",
+        "answer": "https://bsky.app/profile/bsbodden.bsky.social",
+        "sort": 23,
+        "answerExtra": null
+      },
+      {
+        "id": 139845,
+        "question": "Company Logo",
+        "questionType": "File_upload",
+        "answer": "https://sessionize.com/download/ijqarcey~rpMHCf68Vnp4ASVucRqX2X.jpg~profile-picture-1.jpg",
+        "sort": 25,
+        "answerExtra": "Profile Picture – 1.jpg"
       }
     ],
     "categories": []
@@ -599,6 +899,66 @@
         "answer": "https://sessionize.com/download/ihyanyep~H82cXP76eU9gEg9P3n6sEk.png~marca-soujava.png",
         "sort": 25,
         "answerExtra": "marca-soujava.png"
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "730a789f-e2a8-483d-91bc-6e794f1b44d5",
+    "firstName": "Chris",
+    "lastName": "DeMars",
+    "fullName": "Chris DeMars",
+    "bio": "Chris DeMars is a Senior Developer Advocate with over 20 years of technical experience. He speaks all over the world on web accessibility, feature flags, A/B testing, and CSS. For his community contributions, he holds awards as a Progress Champion and former Microsoft MVP, Google Developer Expert, Cloudinary Media Developer Expert, and Auth0 Ambassador. When he is not working on making the web great and accessible you can find him fishing, on the paintball field, rating Detroit Style pizza, and looking for UFO's.",
+    "tagLine": "Senior Developer Advocate at TuxCare",
+    "profilePicture": "https://cdn.sessionize.com/image/0aff-400o400o1-DZTrRVmXSXXmBCc1HeyCNF.jpg",
+    "sessions": [
+      {
+        "id": 1346912,
+        "name": "Coding at the Speed of AI: Who’s Watching the Dependencies?"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [
+      {
+        "id": 139835,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "US",
+        "sort": 17,
+        "answerExtra": null
+      },
+      {
+        "id": 139839,
+        "question": "Twitter handle with @ ex: @prpatel",
+        "questionType": "Short_Text",
+        "answer": null,
+        "sort": 21,
+        "answerExtra": null
+      },
+      {
+        "id": 139842,
+        "question": "LinkedIn URL",
+        "questionType": "Short_Text",
+        "answer": "https://www.linkedin.com/in/chrisdemars/",
+        "sort": 22,
+        "answerExtra": null
+      },
+      {
+        "id": 139843,
+        "question": "Bluesky handle",
+        "questionType": "Short_Text",
+        "answer": null,
+        "sort": 23,
+        "answerExtra": null
+      },
+      {
+        "id": 139845,
+        "question": "Company Logo",
+        "questionType": "File_upload",
+        "answer": null,
+        "sort": 25,
+        "answerExtra": null
       }
     ],
     "categories": []
@@ -847,6 +1207,66 @@
         "answer": null,
         "sort": 25,
         "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "4b82436a-947c-45bb-9d5d-3b94c02c8faa",
+    "firstName": "Daniel",
+    "lastName": "Oh",
+    "fullName": "Daniel Oh",
+    "bio": "Java Champion, CNCF Ambassador & TAG DevEX Co-Chair, Microsoft MVP, Developer Advocate, Technical Marketing, Keynote Speaker, Published Author",
+    "tagLine": "Senior Principal Developer Advocate",
+    "profilePicture": "https://cdn.sessionize.com/image/39f4-400o400o1-GFA5PVtYtJdd7rLzju4jqi.png",
+    "sessions": [
+      {
+        "id": 1325130,
+        "name": "Your Code Never Leaves: Build a Private, Claude Code–Style Coding Agent"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [
+      {
+        "id": 139835,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "6177178732",
+        "sort": 17,
+        "answerExtra": null
+      },
+      {
+        "id": 139839,
+        "question": "Twitter handle with @ ex: @prpatel",
+        "questionType": "Short_Text",
+        "answer": "danieloh30",
+        "sort": 21,
+        "answerExtra": null
+      },
+      {
+        "id": 139842,
+        "question": "LinkedIn URL",
+        "questionType": "Short_Text",
+        "answer": "https://www.linkedin.com/in/daniel-oh-083818112/",
+        "sort": 22,
+        "answerExtra": null
+      },
+      {
+        "id": 139843,
+        "question": "Bluesky handle",
+        "questionType": "Short_Text",
+        "answer": "danieloh30.bsky.social",
+        "sort": 23,
+        "answerExtra": null
+      },
+      {
+        "id": 139845,
+        "question": "Company Logo",
+        "questionType": "File_upload",
+        "answer": "https://sessionize.com/download/iyqaomje~DVS2FQGfMGwK37AzLhEKwd.png~ibm_png19658.png",
+        "sort": 25,
+        "answerExtra": "ibm_PNG19658.png"
       }
     ],
     "categories": []
@@ -1156,6 +1576,66 @@
     "categories": []
   },
   {
+    "id": "a08f2c1e-8b0b-429c-a911-edaa93862e2f",
+    "firstName": "Felipe",
+    "lastName": "Gutierrez Cruz",
+    "fullName": "Felipe Gutierrez Cruz",
+    "bio": "Felipe Gutierrez is a solutions software architect with bachelor’s and master’s degrees in\r\ncomputer science from Instituto Tecnologico y de Estudios Superiores de Monterrey Campus\r\nCiudad de Mexico. Felipe has over 25 years of IT experience and has developed programs\r\nfor companies in multiple vertical industries, such as government, retail, healthcare,\r\neducation, and banking. He is currently working as Staff Engineer for VMware, specializing\r\nin content development for Tanzu Learning and the new Spring Academy learning site,\r\nSpring Framework, Spring Cloud Native Applications, Groovy, and RabbitMQ, among other\r\ntechnologies. He has also worked as a solutions architect for big companies like Nokia,\r\nApple, Redbox, IBM, and Qualcomm. He is the author of Spring Boot Messaging (Apress,\r\n2017) and Spring Cloud Data Flow (Apress, 2020).",
+    "tagLine": "Sr. Staff Engineer",
+    "profilePicture": "https://cdn.sessionize.com/image/449e-400o400o1-nWips2wZudRpbasYqUovdN.jpg",
+    "sessions": [
+      {
+        "id": 1331714,
+        "name": "What If You Could Just Ask Your Database What's Wrong?"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [
+      {
+        "id": 139835,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "CockroachLabs",
+        "sort": 17,
+        "answerExtra": null
+      },
+      {
+        "id": 139839,
+        "question": "Twitter handle with @ ex: @prpatel",
+        "questionType": "Short_Text",
+        "answer": null,
+        "sort": 21,
+        "answerExtra": null
+      },
+      {
+        "id": 139842,
+        "question": "LinkedIn URL",
+        "questionType": "Short_Text",
+        "answer": "https://www.linkedin.com/in/felipeg48/",
+        "sort": 22,
+        "answerExtra": null
+      },
+      {
+        "id": 139843,
+        "question": "Bluesky handle",
+        "questionType": "Short_Text",
+        "answer": null,
+        "sort": 23,
+        "answerExtra": null
+      },
+      {
+        "id": 139845,
+        "question": "Company Logo",
+        "questionType": "File_upload",
+        "answer": "https://sessionize.com/download/ycarvep~3iM3j8P5zAX5G4dMf4XSAg.svg~cockroachlabs-symbol.svg",
+        "sort": 25,
+        "answerExtra": "cockroachlabs-symbol.svg"
+      }
+    ],
+    "categories": []
+  },
+  {
     "id": "a56899b4-eae5-40ac-b71a-5ef5be0945a0",
     "firstName": "Frank",
     "lastName": "Greco",
@@ -1321,6 +1801,66 @@
         "question": "Bluesky handle",
         "questionType": "Short_Text",
         "answer": "cppwfs.bksy.social",
+        "sort": 23,
+        "answerExtra": null
+      },
+      {
+        "id": 139845,
+        "question": "Company Logo",
+        "questionType": "File_upload",
+        "answer": null,
+        "sort": 25,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "82c4f6de-eadb-447d-bbce-d188aebc6c5a",
+    "firstName": "Greg L.",
+    "lastName": "Turnquist",
+    "fullName": "Greg L. Turnquist",
+    "bio": "Greg L. Turnquist worked on the Spring team for over thirteen years and is currently a Sr. Staff Technical Content Engineer at Cockroach Labs. He was the lead developer for Spring Data JPA, Spring Web Services, and contributed to projects like Spring HATEOAS, Spring Data, Spring Boot, and R2DBC. He wrote Packt's best-selling title, Learning Spring Boot 2.0 2nd Edition, its 3rd Edition follow-up, and 12 Rules For Pro Coders. He launched the YouTube channel @ProCoderIO and hasn't met a SQL query yet that he can't speed up.",
+    "tagLine": "Sr. Staff Technical Content Engineer",
+    "profilePicture": "https://cdn.sessionize.com/image/7bc8-400o400o1-BGrYZ6YShgj5imREtNA6KW.jpg",
+    "sessions": [
+      {
+        "id": 1331714,
+        "name": "What If You Could Just Ask Your Database What's Wrong?"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [
+      {
+        "id": 139835,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Cockroach Labs",
+        "sort": 17,
+        "answerExtra": null
+      },
+      {
+        "id": 139839,
+        "question": "Twitter handle with @ ex: @prpatel",
+        "questionType": "Short_Text",
+        "answer": null,
+        "sort": 21,
+        "answerExtra": null
+      },
+      {
+        "id": 139842,
+        "question": "LinkedIn URL",
+        "questionType": "Short_Text",
+        "answer": "https://www.linkedin.com/in/greg-l-turnquist/",
+        "sort": 22,
+        "answerExtra": null
+      },
+      {
+        "id": 139843,
+        "question": "Bluesky handle",
+        "questionType": "Short_Text",
+        "answer": null,
         "sort": 23,
         "answerExtra": null
       },
@@ -1516,6 +2056,126 @@
     "categories": []
   },
   {
+    "id": "e8154769-ac25-4c42-890f-6ccd70e2ec79",
+    "firstName": "Jennifer",
+    "lastName": "Reif",
+    "fullName": "Jennifer Reif",
+    "bio": "Jennifer Reif is a Developer Relations Engineer at Neo4j, speaker, and blogger with an MS in CMIS. An avid developer and problem-solver, she has worked with many businesses and projects to organize and make sense of widespread data assets and leverage them for maximum business value. She has expertise in a variety of commercial and open source tools, and she enjoys learning new technologies, sometimes on a daily basis! Her passion is finding ways to organize chaos and deliver software more effectively.",
+    "tagLine": "Neo4j Developer Relations Engineer",
+    "profilePicture": "https://cdn.sessionize.com/image/1da0-400o400o1-GmwpX6WFUmQTst6mnuJKdc.jpg",
+    "sessions": [
+      {
+        "id": 1336186,
+        "name": "One Tool Call Doesn’t Make an Agent: Building Real Agentic Workflows in Java"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [
+      {
+        "id": 139835,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Neo4j",
+        "sort": 17,
+        "answerExtra": null
+      },
+      {
+        "id": 139839,
+        "question": "Twitter handle with @ ex: @prpatel",
+        "questionType": "Short_Text",
+        "answer": "@JMHReif",
+        "sort": 21,
+        "answerExtra": null
+      },
+      {
+        "id": 139842,
+        "question": "LinkedIn URL",
+        "questionType": "Short_Text",
+        "answer": "https://www.linkedin.com/in/jmhreif/",
+        "sort": 22,
+        "answerExtra": null
+      },
+      {
+        "id": 139843,
+        "question": "Bluesky handle",
+        "questionType": "Short_Text",
+        "answer": null,
+        "sort": 23,
+        "answerExtra": null
+      },
+      {
+        "id": 139845,
+        "question": "Company Logo",
+        "questionType": "File_upload",
+        "answer": null,
+        "sort": 25,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "e5b9e6c6-1477-4b19-8347-06683a7417de",
+    "firstName": "Jennifer",
+    "lastName": "Wadella",
+    "fullName": "Jennifer Wadella",
+    "bio": "Often described as a force of nature, Jennifer is a visionary leader with a proven track record in management excellence and leading software teams to successful execution of business goals. \r\n\r\nWith deep roots in frontend engineering Jennifer is still widely regarded as an expert in the Angular space despite her growing tenure in non-coding management roles. Jennifer combines years of experience in developing JavaScript applications through interfacing with users, stakeholders and business executives with a keen eye on the current development landscape & trends to craft strategic vision and lead teams to sustainable growth that contributes to company success. \r\n\r\nJennifer is passionate about developer communities, and shares her expertise in frontend development, engineering management, maximizing productivity, and community building across the world as a widely sought-after public speaker. She is also the founder of Kansas City Women in Technology, a non-profit that has taught thousands of women and girls in the Kansas City area to code, and helped women enter tech careers.",
+    "tagLine": "Director of Frontend Engineering @ Interplay Learning",
+    "profilePicture": "https://cdn.sessionize.com/image/7908-400o400o1-PwGjCJBj2kaHknrCqYfdMZ.jpg",
+    "sessions": [
+      {
+        "id": 1341679,
+        "name": "Where my humans at? How to hire a real life human engineer in the age of AI"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [
+      {
+        "id": 139835,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Chromatic",
+        "sort": 17,
+        "answerExtra": null
+      },
+      {
+        "id": 139839,
+        "question": "Twitter handle with @ ex: @prpatel",
+        "questionType": "Short_Text",
+        "answer": null,
+        "sort": 21,
+        "answerExtra": null
+      },
+      {
+        "id": 139842,
+        "question": "LinkedIn URL",
+        "questionType": "Short_Text",
+        "answer": "https://www.linkedin.com/in/jennifer-wadella/",
+        "sort": 22,
+        "answerExtra": null
+      },
+      {
+        "id": 139843,
+        "question": "Bluesky handle",
+        "questionType": "Short_Text",
+        "answer": null,
+        "sort": 23,
+        "answerExtra": null
+      },
+      {
+        "id": 139845,
+        "question": "Company Logo",
+        "questionType": "File_upload",
+        "answer": null,
+        "sort": 25,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
     "id": "943e1c6e-d2db-4829-b701-000eaac0f5cd",
     "firstName": "Jeremy",
     "lastName": "Davis",
@@ -1621,6 +2281,66 @@
         "question": "Bluesky handle",
         "questionType": "Short_Text",
         "answer": "@jerdog.dev",
+        "sort": 23,
+        "answerExtra": null
+      },
+      {
+        "id": 139845,
+        "question": "Company Logo",
+        "questionType": "File_upload",
+        "answer": null,
+        "sort": 25,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "f3734903-c73a-4470-b707-fee91b93a7e8",
+    "firstName": "Jodi",
+    "lastName": "Jones",
+    "fullName": "Jodi Jones",
+    "bio": "Jodi Jones is a principal consultant at Lean TECHniques, where she specializes in product management and delivery. She is an accomplished IT professional with a proven track record leading software development teams with a focus on improving product development and delivery using agile techniques. Her background includes software development and delivery, project leadership, team leadership, and coaching. \r\n\r\nJodi is a change enthusiast with a passion to make organizations and the community a great place to work for technology professionals. She has been a central figure in the Des Moines tech scene and has done invaluable work in organizing events, user groups and conferences. She actively organizes the Tech Fuse Des Moines conference (formerly DevOps Days), Product Tank and CIJUG.",
+    "tagLine": "Principal Product and Delivery Consultant at Lean TECHniques",
+    "profilePicture": "https://cdn.sessionize.com/image/6d26-400o400o1-H4jfydh483upr3EPN7mx7n.jpg",
+    "sessions": [
+      {
+        "id": 1335283,
+        "name": "Your Backlog Is Empty: Product Management for Engineers"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [
+      {
+        "id": 139835,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Lean TECHniques",
+        "sort": 17,
+        "answerExtra": null
+      },
+      {
+        "id": 139839,
+        "question": "Twitter handle with @ ex: @prpatel",
+        "questionType": "Short_Text",
+        "answer": null,
+        "sort": 21,
+        "answerExtra": null
+      },
+      {
+        "id": 139842,
+        "question": "LinkedIn URL",
+        "questionType": "Short_Text",
+        "answer": "https://www.linkedin.com/in/jodi-buddin-jones/",
+        "sort": 22,
+        "answerExtra": null
+      },
+      {
+        "id": 139843,
+        "question": "Bluesky handle",
+        "questionType": "Short_Text",
+        "answer": null,
         "sort": 23,
         "answerExtra": null
       },
@@ -2116,6 +2836,66 @@
     "categories": []
   },
   {
+    "id": "ff0a1dd3-c9f2-48e2-88a8-9c0e429251be",
+    "firstName": "Kito",
+    "lastName": "Mann",
+    "fullName": "Kito Mann",
+    "bio": "Kito D. Mann is the Principal Consultant at Virtua, Inc., specializing in enterprise application architecture, training, development, and mentoring with microservices, cloud, Web Components, Angular, and Jakarta/Java EE technologies. He is also the co-host of The Stackd Podcast and the author of JavaServer Faces in Action. Mann has participated in several Java Community Process expert groups (including CDI, JSF, and Portlets) and is an internationally recognized speaker. He is also a Java Champion and Google Developer Expert in Web Technologies. He holds a BA in Computer Science from Johns Hopkins University.",
+    "tagLine": "Principal Consultant, Virtua, Inc. ",
+    "profilePicture": "https://cdn.sessionize.com/image/27a7-400o400o1-SFGYXcLcJkpQqMtDH12aFy.jpg",
+    "sessions": [
+      {
+        "id": 1347788,
+        "name": "Demystifying AI System Protocols"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [
+      {
+        "id": 139835,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Virtua, Inc.",
+        "sort": 17,
+        "answerExtra": null
+      },
+      {
+        "id": 139839,
+        "question": "Twitter handle with @ ex: @prpatel",
+        "questionType": "Short_Text",
+        "answer": null,
+        "sort": 21,
+        "answerExtra": null
+      },
+      {
+        "id": 139842,
+        "question": "LinkedIn URL",
+        "questionType": "Short_Text",
+        "answer": "https://www.linkedin.com/in/kitomann/",
+        "sort": 22,
+        "answerExtra": null
+      },
+      {
+        "id": 139843,
+        "question": "Bluesky handle",
+        "questionType": "Short_Text",
+        "answer": "https://bsky.app/profile/kitomann.bsky.social",
+        "sort": 23,
+        "answerExtra": null
+      },
+      {
+        "id": 139845,
+        "question": "Company Logo",
+        "questionType": "File_upload",
+        "answer": "https://sessionize.com/download/icracrex~BcKACsqzXgxfshM1WWobqy.png~virtua_logolarge.png",
+        "sort": 25,
+        "answerExtra": "Virtua_logoLarge.png"
+      }
+    ],
+    "categories": []
+  },
+  {
     "id": "992db8b5-7d10-4c3b-96a0-6c595220e0e5",
     "firstName": "Laurie",
     "lastName": "Lay",
@@ -2231,6 +3011,126 @@
         "answer": null,
         "sort": 25,
         "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "116696fd-322f-4722-9708-d6aa2bf4baf0",
+    "firstName": "Luiz",
+    "lastName": "Real",
+    "fullName": "Luiz Real",
+    "bio": "Luiz Real is a Software Engineer with 20+ years of experience. Passionate about Java, AI, and emerging technologies, he’s a SouJava São Paulo JUG leader and co-host of The Out of the Box Developer podcast. Beyond his technical leadership, Luiz dedicates part of his career to teaching and mentoring, connecting academic concepts with real-world practices.  He is a frequent speaker at conferences, meetups, and technology events, and is currently working on his first book about Software Engineering Fundamentals.",
+    "tagLine": "Forward Deployed Engineer | Devin Ambassador | Oracle ACE | Helping Java Developers Grow Their Careers Through AI, Community & Education | International Speaker | SouJava Leader",
+    "profilePicture": "https://cdn.sessionize.com/image/fe6a-400o400o1-PgDaBksXLkRMFw4ZySrsN.png",
+    "sessions": [
+      {
+        "id": 1333121,
+        "name": "People-First Software Engineering: 10x Your Team's Delivery with AI Agents"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [
+      {
+        "id": 139835,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Arkana",
+        "sort": 17,
+        "answerExtra": null
+      },
+      {
+        "id": 139839,
+        "question": "Twitter handle with @ ex: @prpatel",
+        "questionType": "Short_Text",
+        "answer": "@lgsreal",
+        "sort": 21,
+        "answerExtra": null
+      },
+      {
+        "id": 139842,
+        "question": "LinkedIn URL",
+        "questionType": "Short_Text",
+        "answer": "https://linkedin.com/in/lgsreal",
+        "sort": 22,
+        "answerExtra": null
+      },
+      {
+        "id": 139843,
+        "question": "Bluesky handle",
+        "questionType": "Short_Text",
+        "answer": null,
+        "sort": 23,
+        "answerExtra": null
+      },
+      {
+        "id": 139845,
+        "question": "Company Logo",
+        "questionType": "File_upload",
+        "answer": "https://sessionize.com/download/iqkafwec~piXwwGqpEAQCJKZvPcyQ6z.svg~arkana.svg",
+        "sort": 25,
+        "answerExtra": "arkana.svg"
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "b4ec38ee-2a62-40f0-85ab-2b4811d2f380",
+    "firstName": "Markus",
+    "lastName": "Eisele",
+    "fullName": "Markus Eisele",
+    "bio": "Markus is a Java Champion, former Java EE Expert Group member, founder of German JavaLand, reputed speaker at Java conferences around the world, and a very well known figure in the Enterprise Java world. ",
+    "tagLine": "Cloud Native and AI in a hybrid world. Loves Java and programming.",
+    "profilePicture": "https://cdn.sessionize.com/image/570a-400o400o1-GoXJrEySFiwtwSTbbGrMtC.jpg",
+    "sessions": [
+      {
+        "id": 1329347,
+        "name": "Trust Me, It Compiles: Putting AI-Generated Java on Trial"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [
+      {
+        "id": 139835,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "IBM Research and Development GmbH",
+        "sort": 17,
+        "answerExtra": null
+      },
+      {
+        "id": 139839,
+        "question": "Twitter handle with @ ex: @prpatel",
+        "questionType": "Short_Text",
+        "answer": "@myfear",
+        "sort": 21,
+        "answerExtra": null
+      },
+      {
+        "id": 139842,
+        "question": "LinkedIn URL",
+        "questionType": "Short_Text",
+        "answer": "https://www.linkedin.com/in/markuseisele/",
+        "sort": 22,
+        "answerExtra": null
+      },
+      {
+        "id": 139843,
+        "question": "Bluesky handle",
+        "questionType": "Short_Text",
+        "answer": "@myfear.com",
+        "sort": 23,
+        "answerExtra": null
+      },
+      {
+        "id": 139845,
+        "question": "Company Logo",
+        "questionType": "File_upload",
+        "answer": "https://sessionize.com/download/tsarpeh~TNj7eij4VCgimtMqLaJBJw.gif~ibm_logor_pos_rgb.gif",
+        "sort": 25,
+        "answerExtra": "IBM_logo®_pos_RGB.gif"
       }
     ],
     "categories": []
@@ -2489,6 +3389,10 @@
     "profilePicture": "https://cdn.sessionize.com/image/2e25-400o400o1-SD2Bmq3FzAJn4DHZ1J8fLf.jpg",
     "sessions": [
       {
+        "id": 1341657,
+        "name": "Choose Your Own Architecture: A Spring Adventure"
+      },
+      {
         "id": 1344499,
         "name": "Fundamentals of Software Engineering in the Age of AI"
       },
@@ -2537,6 +3441,66 @@
         "question": "Bluesky handle",
         "questionType": "Short_Text",
         "answer": "@nts.bsky.social",
+        "sort": 23,
+        "answerExtra": null
+      },
+      {
+        "id": 139845,
+        "question": "Company Logo",
+        "questionType": "File_upload",
+        "answer": null,
+        "sort": 25,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "a6ee49ed-a85d-43bd-8677-bced09824b2c",
+    "firstName": "Nerando",
+    "lastName": "Johnson",
+    "fullName": "Nerando Johnson",
+    "bio": "Current Atlanta freeCodeCamp Organizer | Software Developer ",
+    "tagLine": "Software Developer | Technology Consultant | Technology Community Organizer",
+    "profilePicture": "https://cdn.sessionize.com/image/4b09-400o400o1-LBpXxboMBPRaXpEM9GBjfk.jpg",
+    "sessions": [
+      {
+        "id": 1343420,
+        "name": "The Receipts Economy: What Actually Gets Engineers Hired When AI Writes the Code"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [
+      {
+        "id": 139835,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Hygiena",
+        "sort": 17,
+        "answerExtra": null
+      },
+      {
+        "id": 139839,
+        "question": "Twitter handle with @ ex: @prpatel",
+        "questionType": "Short_Text",
+        "answer": "@Nerajno",
+        "sort": 21,
+        "answerExtra": null
+      },
+      {
+        "id": 139842,
+        "question": "LinkedIn URL",
+        "questionType": "Short_Text",
+        "answer": "https://www.linkedin.com/in/nerando-johnson/",
+        "sort": 22,
+        "answerExtra": null
+      },
+      {
+        "id": 139843,
+        "question": "Bluesky handle",
+        "questionType": "Short_Text",
+        "answer": null,
         "sort": 23,
         "answerExtra": null
       },
@@ -3036,6 +4000,66 @@
     "categories": []
   },
   {
+    "id": "e02322d4-d2f8-420f-8f04-6cd8af9d88ed",
+    "firstName": "Sam",
+    "lastName": "Dengler",
+    "fullName": "Sam Dengler",
+    "bio": "Sam Dengler is a Distinguished Engineer at Delta Air Lines, with 25+ years of experience in event-driven architecture and large-scale enterprise systems. Off the clock, he's usually working a puzzle, watching a sunset, or rewatching a movie he's already seen twice.",
+    "tagLine": "Distinguished Engineer, Delta Air Lines",
+    "profilePicture": "https://cdn.sessionize.com/image/6d67-400o400o1-EZDm4FJxim6EnHyYkNvvbS.png",
+    "sessions": [
+      {
+        "id": 1334266,
+        "name": "What Testing Can't Prove: An Introduction to Formal Verification for Agentic Code"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [
+      {
+        "id": 139835,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Delta Air Lines",
+        "sort": 17,
+        "answerExtra": null
+      },
+      {
+        "id": 139839,
+        "question": "Twitter handle with @ ex: @prpatel",
+        "questionType": "Short_Text",
+        "answer": null,
+        "sort": 21,
+        "answerExtra": null
+      },
+      {
+        "id": 139842,
+        "question": "LinkedIn URL",
+        "questionType": "Short_Text",
+        "answer": "https://www.linkedin.com/samdengler/",
+        "sort": 22,
+        "answerExtra": null
+      },
+      {
+        "id": 139843,
+        "question": "Bluesky handle",
+        "questionType": "Short_Text",
+        "answer": null,
+        "sort": 23,
+        "answerExtra": null
+      },
+      {
+        "id": 139845,
+        "question": "Company Logo",
+        "questionType": "File_upload",
+        "answer": null,
+        "sort": 25,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
     "id": "050a90cc-1017-438f-8011-d94c7bd6f252",
     "firstName": "Sara",
     "lastName": "Hix",
@@ -3340,6 +4364,66 @@
     "categories": []
   },
   {
+    "id": "bdcf9fac-1a10-416b-9dc9-be50b718e9af",
+    "firstName": "Spencer",
+    "lastName": "Gibb",
+    "fullName": "Spencer Gibb",
+    "bio": "Spencer Gibb is a Software Engineer and he is the co-founder and lead of the Spring Cloud Core projects.\r\n\r\nHis interests include distributed systems, JVM languages, web services frameworks, message-driven architectures and making software development simpler.\r\n\r\nHe has industry experience in early e-commerce platforms, government and non-profit organizations, and business intelligence startups.  He has extensive java experience and experience in other languages such as scala and python.",
+    "tagLine": "Co-founder and Lead of Spring Cloud",
+    "profilePicture": "https://cdn.sessionize.com/image/1f54-400o400o1-nDgwV87okM82voB9vbKmKD.jpg",
+    "sessions": [
+      {
+        "id": 1341657,
+        "name": "Choose Your Own Architecture: A Spring Adventure"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [
+      {
+        "id": 139835,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Broadcom",
+        "sort": 17,
+        "answerExtra": null
+      },
+      {
+        "id": 139839,
+        "question": "Twitter handle with @ ex: @prpatel",
+        "questionType": "Short_Text",
+        "answer": "@spencerbgibb",
+        "sort": 21,
+        "answerExtra": null
+      },
+      {
+        "id": 139842,
+        "question": "LinkedIn URL",
+        "questionType": "Short_Text",
+        "answer": "https://www.linkedin.com/in/spencergibb/",
+        "sort": 22,
+        "answerExtra": null
+      },
+      {
+        "id": 139843,
+        "question": "Bluesky handle",
+        "questionType": "Short_Text",
+        "answer": "@spencer.gibb.us",
+        "sort": 23,
+        "answerExtra": null
+      },
+      {
+        "id": 139845,
+        "question": "Company Logo",
+        "questionType": "File_upload",
+        "answer": null,
+        "sort": 25,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
     "id": "a2dd26dd-15d5-435d-8989-27b71a7ae3ea",
     "firstName": "Susa",
     "lastName": "Hart",
@@ -3395,6 +4479,66 @@
         "answer": null,
         "sort": 25,
         "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "0e577c69-f95e-4044-a53c-d626732f2bb6",
+    "firstName": "Tejas",
+    "lastName": "Chopra",
+    "fullName": "Tejas Chopra",
+    "bio": "Tejas Chopra is a Senior Software Engineer, working in the Data Storage Platform team at Netflix, where he is responsible for architecting storage solutions to support Netflix Studios and Netflix Streaming Platform. Prior to Netflix, Tejas was working on designing and implementing the storage infrastructure at Box, Inc. to support a cloud content management platform that scales to petabytes of storage & millions of users. Tejas has worked on distributed file systems & backend architectures, both in on-premise and cloud environments as part of several startups in his career. Tejas is an International Keynote Speaker and periodically conducts seminars on Micro services, NFTs, Software Development & Cloud Computing and has a Masters Degree in Electrical & Computer Engineering from Carnegie Mellon University, with a specialization in Computer Systems.",
+    "tagLine": "Senior Software Engineer, Netflix",
+    "profilePicture": "https://cdn.sessionize.com/image/8caf-400o400o1-NL4BWWTNSwV2YY7sZEzLS8.jpeg",
+    "sessions": [
+      {
+        "id": 1325839,
+        "name": "Headroom: A Context Optimization Layer for LLM Applications"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [
+      {
+        "id": 139835,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "Headroom Labs, Inc.",
+        "sort": 17,
+        "answerExtra": null
+      },
+      {
+        "id": 139839,
+        "question": "Twitter handle with @ ex: @prpatel",
+        "questionType": "Short_Text",
+        "answer": null,
+        "sort": 21,
+        "answerExtra": null
+      },
+      {
+        "id": 139842,
+        "question": "LinkedIn URL",
+        "questionType": "Short_Text",
+        "answer": "https://linkedin.com/in/chopratejas",
+        "sort": 22,
+        "answerExtra": null
+      },
+      {
+        "id": 139843,
+        "question": "Bluesky handle",
+        "questionType": "Short_Text",
+        "answer": null,
+        "sort": 23,
+        "answerExtra": null
+      },
+      {
+        "id": 139845,
+        "question": "Company Logo",
+        "questionType": "File_upload",
+        "answer": "https://sessionize.com/download/lmaukde~TYG5FZq34o5wzgnjqtyq74.png~headroom-square-1.png",
+        "sort": 25,
+        "answerExtra": "headroom-square (1).png"
       }
     ],
     "categories": []
@@ -3460,6 +4604,66 @@
     "categories": []
   },
   {
+    "id": "d1b8a295-be60-4e1f-b30e-4e58bbf1c9b6",
+    "firstName": "Tim",
+    "lastName": "Kelly",
+    "fullName": "Tim Kelly",
+    "bio": "As an Developer Advocate at MongoDB, I specialize in leveraging my Java expertise to build scalable applications, with a particular focus on integrating MongoDB. My role involves not only developing solutions but also sharing insights with the developer community through various platforms. Passionate about continuous learning and innovation, I aim to demystify complex technologies and empower developers with practical knowledge.",
+    "tagLine": "Software Developer Advocate, MongoDB",
+    "profilePicture": "https://cdn.sessionize.com/image/2d68-400o400o1-KdEPTBP5uaofZhR9K9hQuv.jpg",
+    "sessions": [
+      {
+        "id": 1330238,
+        "name": "From Signals to Decisions: How AI Agents Help Prevent Fraud in Real Time"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [
+      {
+        "id": 139835,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "MongoDB",
+        "sort": 17,
+        "answerExtra": null
+      },
+      {
+        "id": 139839,
+        "question": "Twitter handle with @ ex: @prpatel",
+        "questionType": "Short_Text",
+        "answer": null,
+        "sort": 21,
+        "answerExtra": null
+      },
+      {
+        "id": 139842,
+        "question": "LinkedIn URL",
+        "questionType": "Short_Text",
+        "answer": "https://www.linkedin.com/in/timothee-kelly/",
+        "sort": 22,
+        "answerExtra": null
+      },
+      {
+        "id": 139843,
+        "question": "Bluesky handle",
+        "questionType": "Short_Text",
+        "answer": null,
+        "sort": 23,
+        "answerExtra": null
+      },
+      {
+        "id": 139845,
+        "question": "Company Logo",
+        "questionType": "File_upload",
+        "answer": "https://sessionize.com/download/ccackerna~BWPKDMMnePpwEyEnEacR8T.png~mongodb-spring-green-press-kit.png",
+        "sort": 25,
+        "answerExtra": "MongoDB Spring Green Press Kit.png"
+      }
+    ],
+    "categories": []
+  },
+  {
     "id": "64b25670-360f-44d1-ad2f-ae07234078c7",
     "firstName": "Tom",
     "lastName": "Cools",
@@ -3515,6 +4719,126 @@
         "answer": "https://sessionize.com/download/ghafheu~QZb8LeQmm38TdLupdaA6A6.png~6a467afe47b825c1951c96e2_logo-stacked-positive.png",
         "sort": 25,
         "answerExtra": "6a467afe47b825c1951c96e2_Logo-Stacked-Positive.png"
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "66b84692-43d9-4747-a44f-e025749563af",
+    "firstName": "Tracy",
+    "lastName": "Lee",
+    "fullName": "Tracy Lee",
+    "bio": "Tracy Lee is the CEO at This Dot Labs, where she helps organizations turn ambitious ideas into products and business capabilities. She is a GitHub Star, Google Developer Expert, Microsoft MVP, RxJS Core Team member, and frequent international keynote speaker. She is also a longtime open source leader, community builder, and co-host of the Modern Web Podcast.\r\nToday, Tracy is exploring what becomes possible when AI gives business leaders the power to build. She has redesigned operational workflows using ChatGPT Work, reusable skills, and automation, and making previously impractical projects possible. Her work brings business, product, and engineering together to establish new ways of working and create measurable value with AI.",
+    "tagLine": "CEO of This Dot Labs, Technologist, Google Developer Expert, Microsoft MVP",
+    "profilePicture": "https://cdn.sessionize.com/image/1a99-400o400o1-92-43d9-4747-a44f-e025749563af.804c25a5-f67a-44e5-b9f3-dafeb4b91846.jpg",
+    "sessions": [
+      {
+        "id": 1325531,
+        "name": "How I Automated $100,000 in Operations Spend with ChatGPT"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [
+      {
+        "id": 139835,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "This Dot Labs",
+        "sort": 17,
+        "answerExtra": null
+      },
+      {
+        "id": 139839,
+        "question": "Twitter handle with @ ex: @prpatel",
+        "questionType": "Short_Text",
+        "answer": "@ladyleet",
+        "sort": 21,
+        "answerExtra": null
+      },
+      {
+        "id": 139842,
+        "question": "LinkedIn URL",
+        "questionType": "Short_Text",
+        "answer": "https://linkedin.com/in/tracyslee",
+        "sort": 22,
+        "answerExtra": null
+      },
+      {
+        "id": 139843,
+        "question": "Bluesky handle",
+        "questionType": "Short_Text",
+        "answer": null,
+        "sort": 23,
+        "answerExtra": null
+      },
+      {
+        "id": 139845,
+        "question": "Company Logo",
+        "questionType": "File_upload",
+        "answer": null,
+        "sort": 25,
+        "answerExtra": null
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "d98ac233-d319-45ab-9729-41f7c4ae2a62",
+    "firstName": "Valarie",
+    "lastName": "Regas",
+    "fullName": "Valarie Regas",
+    "bio": "Valarie Regas is a DevOps fanatic, a Georgia Tech coding bootcamp graduate, and a veteran mommy. She holds a BA in Psychology and currently works in Computer Science education. After years being a stay-at-home mom, she decided to change her life by entering tech, and has learned a lot along the way. Outside of work, she enjoys mixed martial arts fighting, table-top role playing games, public speaking, creating tiny humans, and activism of all sorts.",
+    "tagLine": "DevOps, Advocacy, and Human Interest",
+    "profilePicture": "https://cdn.sessionize.com/image/d1d3-400o400o1-swfigjHbpyg9v2JbJQKEVd.jpg",
+    "sessions": [
+      {
+        "id": 1326318,
+        "name": "Productivity Theater: When ‘Just Use AI’ Becomes a Management Strategy"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [
+      {
+        "id": 139835,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "CodePath",
+        "sort": 17,
+        "answerExtra": null
+      },
+      {
+        "id": 139839,
+        "question": "Twitter handle with @ ex: @prpatel",
+        "questionType": "Short_Text",
+        "answer": "@valarieregas",
+        "sort": 21,
+        "answerExtra": null
+      },
+      {
+        "id": 139842,
+        "question": "LinkedIn URL",
+        "questionType": "Short_Text",
+        "answer": "https://www.linkedin.com/in/valarieregas/",
+        "sort": 22,
+        "answerExtra": null
+      },
+      {
+        "id": 139843,
+        "question": "Bluesky handle",
+        "questionType": "Short_Text",
+        "answer": null,
+        "sort": 23,
+        "answerExtra": null
+      },
+      {
+        "id": 139845,
+        "question": "Company Logo",
+        "questionType": "File_upload",
+        "answer": null,
+        "sort": 25,
+        "answerExtra": null
       }
     ],
     "categories": []
@@ -3695,6 +5019,66 @@
         "answer": "https://sessionize.com/download/jxavxem~41qwdr2XgX1mWVnMgdtyPL.png~large.png",
         "sort": 25,
         "answerExtra": "large.png"
+      }
+    ],
+    "categories": []
+  },
+  {
+    "id": "8dfe596b-22ae-422b-8b4a-b71ddceea4d7",
+    "firstName": "Zrybea",
+    "lastName": "Whitfield",
+    "fullName": "Zrybea Whitfield",
+    "bio": "Zrybea \"Zea\" Whitfield is a backend software engineer at The Home Depot, where she works on complex enterprise systems and explores practical applications of AI-assisted development. Her recent work focuses on spec-driven, human-in-the-loop workflows that support technical design, implementation, testing, and production validation. She is a U.S. Army Reserve veteran and former medic, serves on the board of Resilient Coders, and mentors emerging engineers. Zea is passionate about making complex engineering practices practical, accessible, and useful for working developers.",
+    "tagLine": "Software Engineer at The Home Depot | Java, Cloud & AI-Enabled Engineering",
+    "profilePicture": "https://cdn.sessionize.com/image/7deb-400o400o1-XRWEgzS1x1LnMDsn2UCH1r.jpg",
+    "sessions": [
+      {
+        "id": 1339286,
+        "name": "The Agent Can Read the Code, but Only You Can Read the Room"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [
+      {
+        "id": 139835,
+        "question": "Company",
+        "questionType": "Short_Text",
+        "answer": "The Home Depot",
+        "sort": 17,
+        "answerExtra": null
+      },
+      {
+        "id": 139839,
+        "question": "Twitter handle with @ ex: @prpatel",
+        "questionType": "Short_Text",
+        "answer": null,
+        "sort": 21,
+        "answerExtra": null
+      },
+      {
+        "id": 139842,
+        "question": "LinkedIn URL",
+        "questionType": "Short_Text",
+        "answer": "https://www.linkedin.com/in/zrybeawhitfield/",
+        "sort": 22,
+        "answerExtra": null
+      },
+      {
+        "id": 139843,
+        "question": "Bluesky handle",
+        "questionType": "Short_Text",
+        "answer": null,
+        "sort": 23,
+        "answerExtra": null
+      },
+      {
+        "id": 139845,
+        "question": "Company Logo",
+        "questionType": "File_upload",
+        "answer": null,
+        "sort": 25,
+        "answerExtra": null
       }
     ],
     "categories": []

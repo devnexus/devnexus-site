@@ -16,6 +16,8 @@ bio: Nathaniel T. Schutta is a software architect and Java Champion focused on c
 tagLine: Architect as a Service
 profilePicture: https://cdn.sessionize.com/image/2e25-400o400o1-SD2Bmq3FzAJn4DHZ1J8fLf.jpg
 sessions:
+- id: 1341657
+  name: 'Choose Your Own Architecture: A Spring Adventure'
 - id: 1344499
   name: Fundamentals of Software Engineering in the Age of AI
 - id: 1340971

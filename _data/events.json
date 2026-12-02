@@ -441,6 +441,82 @@
       },
       {
         "questionAnswers": [],
+        "id": "1341657",
+        "title": "Choose Your Own Architecture: A Spring Adventure",
+        "description": "You're standing at the edge of a legacy system. Behind you, an aging monolith groans under a decade of features. Ahead, three paths diverge in the fog.\r\n\r\nIf you choose event-driven systems, turn to page 12. If you brave the microservices forest, turn to page 47. If you retreat to the modular monolith, turn to page 83.\r\n\r\nIt used to be a simple quest: build a transactional web app and call it a day. Now there's no single map. Stakeholders change the rules mid-game, requirements spawn like random encounters, and \"it depends\" is the only answer that holds up.\r\n\r\nLuckily, Spring supports whichever route you choose. In this choose-your-own-adventure-style session, we'll explore each path, what it costs, what it unlocks, and where the traps hide. Along the way, you'll pick up the Spring features that make each one work.\r\n\r\nBest of all, you can replay. Your architecture shouldn't need a ground-up rewrite every time the story twists, and you'll leave knowing how to switch paths mid-adventure without losing your progress.\r\n\r\nChoose wisely. (But unlike the paperbacks, no choice ends with you being eaten by a grue.)",
+        "startsAt": null,
+        "endsAt": null,
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "bdcf9fac-1a10-416b-9dc9-be50b718e9af",
+            "name": "Spencer Gibb"
+          },
+          {
+            "id": "1f3fa71c-0021-4d6e-af47-0013ecbaeb33",
+            "name": "Nathaniel Schutta"
+          }
+        ],
+        "categories": [
+          {
+            "id": 139840,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 507387,
+                "name": "Java & the JVM Ecosystem"
+              }
+            ],
+            "sort": 0
+          }
+        ],
+        "roomId": null,
+        "room": null,
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [],
+        "id": "1346912",
+        "title": "Coding at the Speed of AI: Who’s Watching the Dependencies?",
+        "description": "AI coding assistants have accelerated how we write code and pull in dependencies, but review and scrutiny haven't kept pace. This talk examines the tension between AI-driven velocity and the accountability required to ship secure software. We will discuss practical ways to rebuild review discipline and learn to protect the entire software ecosystem rather than just evaluating individual packages. Join this session to gain a more sustainable, confident relationship with the code you ship, even when using AI tools daily.",
+        "startsAt": null,
+        "endsAt": null,
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "730a789f-e2a8-483d-91bc-6e794f1b44d5",
+            "name": "Chris DeMars"
+          }
+        ],
+        "categories": [
+          {
+            "id": 139840,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 507383,
+                "name": "Security"
+              }
+            ],
+            "sort": 0
+          }
+        ],
+        "roomId": null,
+        "room": null,
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [],
         "id": "1333606",
         "title": "Context and Similarity - Food for Thought",
         "description": "In GenAI Java applications, “context” is critically important for guiding LLMs to generate useful results.  You can include context in a simple prompt or extract it from a data store, e.g., in a RAG-based system. Context is what separates a chatbot that sounds smart from one that is actually helpful.  It lets agents make more accurate decisions about what actions to take.  Unfortunately, control of your context also allows black hats to distort results for nefarious purposes. \r\nThis short session breaks down context into similarity and embeddings.  You’ll learn the fundamentals of embeddings, how embeddings turn text into vectors, how similarity search finds the best matching chunks, and what your Java code is really doing when it chunks documents, queries a vector store, and selects results to feed the LLM. We will cover the practical knobs that matter, including chunk size and overlap, metadata filters, distance metrics, and top-k settings, and how each one impacts answer quality, latency, and the risk of hallucinations. You will also see why adding more context and larger “context windows” isn't always better, and how to focus on the right context instead.\r\n",
@@ -477,6 +553,42 @@
       },
       {
         "questionAnswers": [],
+        "id": "1333727",
+        "title": "Cost-free local inference and intelligent routing in the Java VM",
+        "description": "There are many techniques to reduce token costs, keep your confidencial information from leaving your local compute and maximize your resources. In this session see how we can do that all inside the Java VM, the pervasive, scalable, piece of infrastructure that powers the vast majority of critical systems in the world. Learn about intelligent LLM routing, local models, the JVM powerful optimizations for AI.",
+        "startsAt": null,
+        "endsAt": null,
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "4deee821-d54c-4f81-a909-07a61689e41e",
+            "name": "Brian Sam-Bodden"
+          }
+        ],
+        "categories": [
+          {
+            "id": 139840,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 507382,
+                "name": "Production AI Engineering"
+              }
+            ],
+            "sort": 0
+          }
+        ],
+        "roomId": null,
+        "room": null,
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [],
         "id": "1331551",
         "title": "Customer Trust Is the Last Real Edge: A Leader's Guardrails for AI Adoption",
         "description": "Every competitor has the same models. The differentiator is whether customers trust what you ship. A practical guide for leaders on setting AI guardrails, deciding what's actually ready, and protecting engineering quality while moving fast.\r\n\r\nThis session is about the decisions leaders own when AI enters the SDLC:\r\nWhere AI genuinely creates value in your delivery pipeline vs. where it quietly moves risk downstream\r\nSetting guardrails teams will actually follow — and why blanket policies fail\r\nRebuilding the go/no-go decision for features whose behavior you can't fully specify\r\nWhat to measure to know whether AI adoption is improving quality or just increasing throughput of rework\r\nHelping senior engineers adapt without treating their skepticism as resistance\r\n\r\nGrounded in real enterprise AI launch-readiness programs, including where the initial approach was wrong.\r\n\r\nTarget audience: Engineering managers, architects, technical program managers, senior ICs guiding AI adoption.\r\n\r\nTakeaways:\r\nA decision framework for where AI belongs in your SDLC\r\nGuardrail patterns that survive contact with real teams\r\nLeading indicators that distinguish quality improvement from rework growth\r\nLevel: Intermediate\r\n",
@@ -498,6 +610,42 @@
               {
                 "id": 507368,
                 "name": "Tech Leadership"
+              }
+            ],
+            "sort": 0
+          }
+        ],
+        "roomId": null,
+        "room": null,
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [],
+        "id": "1347788",
+        "title": "Demystifying AI System Protocols",
+        "description": "In November, 2024, Anthropic introduced the Model Context Protocol (MCP) to standardize how LLMs connect to services. Several months later, Google followed with the Agent2Agent (A2A) protocol to define how agents communicate with one another. Since then we've seen more emerging standards, such as Skills, plugins, and Agent Client Protocol (ACP). You’ve likely heard of these protocols and standards, but how do they really work? What technologies power them? How is security enforced? What bindings exist across languages and frameworks? \r\n\r\nCome to this session to peel back the curtain and see how it all works.",
+        "startsAt": null,
+        "endsAt": null,
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "ff0a1dd3-c9f2-48e2-88a8-9c0e429251be",
+            "name": "Kito Mann"
+          }
+        ],
+        "categories": [
+          {
+            "id": 139840,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 522327,
+                "name": "AI and LLM Fundamentals"
               }
             ],
             "sort": 0
@@ -737,6 +885,42 @@
       },
       {
         "questionAnswers": [],
+        "id": "1330238",
+        "title": "From Signals to Decisions: How AI Agents Help Prevent Fraud in Real Time",
+        "description": "Turn fraud signals into real-time actions with AI agents. We’ll build a Java fraud-detection workflow where a Spring AI agent reacts to Kafka events, uses Kafka Streams to analyze transaction behavior, finds similar fraud patterns with Vector Search, and calls controlled tools to investigate and act. We’ll explore how agents can combine multiple signals while keeping the critical parts of the system deterministic and explainable.\r\n Outline:\r\nProblem & fraud signals \r\nArchitecture: Kafka → Spring AI agent → tools\r\nKafka Streams for behavioral analysis\r\nVector similarity for previous fraud patterns\r\nAgent tools, decisions, and actions \r\nGuardrails, observability, and demo",
+        "startsAt": null,
+        "endsAt": null,
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "d1b8a295-be60-4e1f-b30e-4e58bbf1c9b6",
+            "name": "Tim Kelly"
+          }
+        ],
+        "categories": [
+          {
+            "id": 139840,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 507382,
+                "name": "Production AI Engineering"
+              }
+            ],
+            "sort": 0
+          }
+        ],
+        "roomId": null,
+        "room": null,
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": false
+      },
+      {
+        "questionAnswers": [],
         "id": "1344499",
         "title": "Fundamentals of Software Engineering in the Age of AI",
         "description": "AI doesn't replace what you know. It multiplies it. Hand a coding agent to someone who understands design, testing, and how systems fail, and they move faster than ever. Hand it to someone who doesn't, and they produce more code they can't explain, faster than ever. Same tool. Very different results.\r\n\r\nThat's what the \"software engineering is dead\" headlines miss. We've heard it before with code generators, low-code, and no-code. Each time, the job changed, the fundamentals stayed, and the people who understood the craft came out ahead.\r\n\r\nIn this keynote, Dan Vega and Nate Schutta look at what is really changing in our work and what is just noise. We'll talk about the skills that matter more now, not less: reading code critically, naming and design, testing, and the judgment to know when an answer is wrong. You'll leave knowing where to invest your time, and why the craft is worth more than ever.",
@@ -850,6 +1034,78 @@
         "status": "Accepted",
         "isInformed": true,
         "isConfirmed": true
+      },
+      {
+        "questionAnswers": [],
+        "id": "1325839",
+        "title": "Headroom: A Context Optimization Layer for LLM Applications",
+        "description": "LLM tokens are expensive. With context windows expanding to 1M+ tokens, a single API call can cost several dollars & in production systems handling thousands of requests, these costs compound quickly.\r\nMost optimization efforts focus on model selection or prompt engineering, but the context itself often contains massive redundancy.\r\n\r\nHeadroom is an open-source Python library (https://github.com/headroomlabs-ai/headroom) that sits between your application and your LLM provider, transparently optimizing context before it reaches the model. Headroom is at 68k+ Github stars, 2.5M downloads / month and is used by Fortune 100 companies for reducing their token spend.\r\n\r\nThe core insight is simple: LLM contexts—especially in agentic workflows—are filled with repetitive tool outputs, verbose JSON arrays, and boilerplate that consumes tokens without adding proportional value. In this session, we will cover what these bloated tokens are, how to measure them, and some real world implications.\r\n\r\nWe will also mention some novel concepts such as reversible compression, cache aligners, compression routers, and even persistent memory\r\n\r\nReal-world results from using token compression:\r\n- 50-90% token reduction on typical agentic workloads\r\n- Drop-in integrations for LangChain, OpenAI, Anthropic, and any OpenAI-compatible provider\r\n- Zero code changes required when using the proxy server",
+        "startsAt": null,
+        "endsAt": null,
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "0e577c69-f95e-4044-a53c-d626732f2bb6",
+            "name": "Tejas Chopra"
+          }
+        ],
+        "categories": [
+          {
+            "id": 139840,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 522327,
+                "name": "AI and LLM Fundamentals"
+              }
+            ],
+            "sort": 0
+          }
+        ],
+        "roomId": null,
+        "room": null,
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [],
+        "id": "1325531",
+        "title": "How I Automated $100,000 in Operations Spend with ChatGPT",
+        "description": "Operational work accumulates quietly. A recurring report, a research request, a status update, or a process that lives inside one person’s head may seem small. Together, these workflows consume meaningful time and money.\r\nI began treating every repeated piece of work as a system that could be automated. Using ChatGPT work, reusable skills, connected tools, and scheduled automations, I built an AI operating system around my role. These workflows now complete recurring work, prepare decisions, create deliverables, and keep important processes moving. So far, they have removed at least $100,000 in operating spend.\r\nIn this session, I will \"live code\" and show what I did. We will examine real workflows before and after automation, how I captured the context and judgment each process required, where I added human review, and how I measured the financial value.",
+        "startsAt": null,
+        "endsAt": null,
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "66b84692-43d9-4747-a44f-e025749563af",
+            "name": "Tracy Lee"
+          }
+        ],
+        "categories": [
+          {
+            "id": 139840,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 507368,
+                "name": "Tech Leadership"
+              }
+            ],
+            "sort": 0
+          }
+        ],
+        "roomId": null,
+        "room": null,
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": false
       },
       {
         "questionAnswers": [],
@@ -1181,6 +1437,150 @@
       },
       {
         "questionAnswers": [],
+        "id": "1331351",
+        "title": "One Model to Rule Them All Is Terrible Architecture",
+        "description": "We often talk about “the model” as though AI models were interchangeable versions of the same thing. They are not. Frontier language models, reasoning models, small language models, embedding models, rerankers, vision models, audio models, generative image and video models, specialized models, open-weight models, quantized models, lions, tigers, and bears, oh my! solve different problems and operate under very different constraints. Choosing an AI model increasingly looks less like picking a product and more like selecting the right computational tool for a particular job.\r\n\r\nThis session provides a practical tour of the modern model landscape. We will look at what these different classes of models actually do, where each fits, and how factors such as capability, modality, latency, cost, privacy, deployment location, hardware requirements, context size, and quantization affect architectural decisions. From there, we will look at model routing for selecting or combining models based on the work being performed instead of sending every request to the largest general-purpose model available. Demos will show how several different model types can participate in a single application or workflow.\r\n\r\nAttendees will leave able to look beyond model names and benchmarks and reason about models by capability and workload and how to design systems that choose the right model for the right task rather than forcing every problem through the same one.",
+        "startsAt": null,
+        "endsAt": null,
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "54bcfba7-ded3-4820-84dc-c93ec03c9e40",
+            "name": "Blaize Stewart"
+          }
+        ],
+        "categories": [
+          {
+            "id": 139840,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 507381,
+                "name": "System Design"
+              }
+            ],
+            "sort": 0
+          }
+        ],
+        "roomId": null,
+        "room": null,
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [],
+        "id": "1336186",
+        "title": "One Tool Call Doesn’t Make an Agent: Building Real Agentic Workflows in Java",
+        "description": "Everyone seems to be building agentic AI systems that go well beyond a single request and response with multi-step workflows, autonomous decision-making, and entire processes handed off to an agent. It is an exciting picture, but feels heavy on dream and light on detail. So what does that actually look like once you sit down at your desk to build agentic Java solutions?\r\nIn this session, we will build a real agentic Java application using LangChain4j, tackling a problem plenty of avid readers are probably familiar with: finding a book for this month’s reading challenge, then hunting the library catalog and searching digital reading apps for a copy. We will walk through how the agent plans across multiple steps, calls out to different sources along the way, and decides what to do next, including when to stop and ask for help instead of guessing.\r\nCome see what it actually takes to move from a single tool call to a genuine agentic workflow and leave with the building blocks to write the next chapter of your own Java projects.",
+        "startsAt": null,
+        "endsAt": null,
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "e8154769-ac25-4c42-890f-6ccd70e2ec79",
+            "name": "Jennifer Reif"
+          }
+        ],
+        "categories": [
+          {
+            "id": 139840,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 507386,
+                "name": "Building AI-Native Applications"
+              }
+            ],
+            "sort": 0
+          }
+        ],
+        "roomId": null,
+        "room": null,
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": false
+      },
+      {
+        "questionAnswers": [],
+        "id": "1346945",
+        "title": "Panel: Do you really need an IDE?",
+        "description": "Do you really need an IDE?\r\n\r\nAI coding agents are changing the way we build software. They can explore codebases, implement features, run tests, debug problems, and work on multiple tasks in parallel.\r\n\r\nSo what is the IDE for now?\r\n\r\nIs it still the developer's primary workspace, or are agents moving software development into terminals, browsers, agent clients, and other environments? What does an IDE still do better than an agent? And what should an IDE become if developers spend less time writing code and more time directing and reviewing it?\r\n\r\nRather than presenting a single answer, this session will be an open discussion about the future of the IDE. We'll discuss how the developers are actually working with agents today, what we're gaining, what we're losing, and whether the IDE is still the right abstraction for modern software development.\r\n",
+        "startsAt": null,
+        "endsAt": null,
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "f58eda10-92dc-41a0-ac4a-b1a9f2bd7e97",
+            "name": "Anton Arhipov"
+          }
+        ],
+        "categories": [
+          {
+            "id": 139840,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 507368,
+                "name": "Tech Leadership"
+              }
+            ],
+            "sort": 0
+          }
+        ],
+        "roomId": null,
+        "room": null,
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": false
+      },
+      {
+        "questionAnswers": [],
+        "id": "1333121",
+        "title": "People-First Software Engineering: 10x Your Team's Delivery with AI Agents",
+        "description": "AI adoption often starts with individual developers, but its real impact comes when knowledge and practices spread across the team. This session presents a People-First approach to working with AI agents, showing how developers can turn individual experiments into shared engineering practices.\r\n\r\nWe’ll explore why software engineering fundamentals matter even more when working with AI agents, and how Java developers can use context engineering and harness engineering to direct, evaluate, and improve agentic workflows. A live demonstration with a Java application will show these ideas in practice.\r\n\r\nThe session connects individual experimentation with team adoption: how to share what works, build on each other’s knowledge, and turn successful practices into repeatable team capabilities. AI doesn’t create 10x teams. People do. AI agents can amplify strong engineering fundamentals, shared knowledge, and better practices to help teams accelerate software delivery.",
+        "startsAt": null,
+        "endsAt": null,
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "116696fd-322f-4722-9708-d6aa2bf4baf0",
+            "name": "Luiz Real"
+          }
+        ],
+        "categories": [
+          {
+            "id": 139840,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 507384,
+                "name": "Soft Skills in an AI Era"
+              }
+            ],
+            "sort": 0
+          }
+        ],
+        "roomId": null,
+        "room": null,
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [],
         "id": "1340971",
         "title": "Pouring AI Sauce on Your Architecture",
         "description": "Today, you are being besieged by people claiming that AI is the secret ingredient that will solve every problem in your company. But AI is the sauce, not the meal—don’t let it drown your systems. There is tremendous business pressure to introduce AI into all aspects of your organization; however, many stakeholders, division leads, and developers lack a consistent understanding of what that truly means or a unified approach for assembling these pieces into a coherent system.\r\nAs architects, we must navigate the pros and cons to create architectures that solve business needs both today and in the future. We must also guide each of these groups toward building effective solutions. AI impacts your entire software development lifecycle, altering how you design, build, and test systems. As an architect, you need to design systems that take advantage of AI while limiting the blast radius of its approximations.  In an AI world, the fundamentals of software engineering, the practices, the discipline, the ceremonies, are *more* critical today as AI enables us to move faster with higher quality.\r\n",
@@ -1218,6 +1618,42 @@
         "status": "Accepted",
         "isInformed": true,
         "isConfirmed": false
+      },
+      {
+        "questionAnswers": [],
+        "id": "1326318",
+        "title": "Productivity Theater: When ‘Just Use AI’ Becomes a Management Strategy",
+        "description": "We’re living through a strange era of work: leaders are told AI enables “10×” or “100×” productivity, while engineers are quietly fixing AI-introduced bugs, validating hallucinated outputs, and absorbing the mental load of tools that are powerful, but deeply imperfect. \r\n\r\nThis talk is about surviving that reality. We’ll examine what actually happens when AI rules real developer workflows: where trust is partial, verification is mandatory, and speed often comes at the cost of focus and creativity. We’ll talk candidly about productivity theater, unrealistic expectations, and the quiet burnout that happens when “just use AI” becomes a substitute for good leadership and sustainable engineering practices. \r\n\r\nDrawing from real conversations with engineers and teams, this session offers practical ways to: • Push back (constructively) against impossible productivity narratives • Use AI without surrendering judgment, craft, or accountability • Protect mental energy in environments obsessed with output metrics • Re-anchor engineering values around humans, not hype cycles \r\n\r\nThis isn’t a talk about how to get more done. It’s a talk about how to keep doing good work, and maintain health and stability, in a world that thinks software engineers should be machines. ",
+        "startsAt": null,
+        "endsAt": null,
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "d98ac233-d319-45ab-9729-41f7c4ae2a62",
+            "name": "Valarie Regas"
+          }
+        ],
+        "categories": [
+          {
+            "id": 139840,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 507384,
+                "name": "Soft Skills in an AI Era"
+              }
+            ],
+            "sort": 0
+          }
+        ],
+        "roomId": null,
+        "room": null,
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
       },
       {
         "questionAnswers": [],
@@ -1553,6 +1989,78 @@
       },
       {
         "questionAnswers": [],
+        "id": "1339286",
+        "title": "The Agent Can Read the Code, but Only You Can Read the Room",
+        "description": "An AI coding agent can tour a codebase faster than you can refill your coffee, follow a request through a maze of services, and produce a respectable stack of tests on the way out. It can also, with complete confidence, build the wrong thing. The implementation may satisfy the ticket while completely missing the business problem.\r\n\r\nThat gap is where the engineer comes in. My approach to spec-driven development starts before the first line of generated code: translating the business ask into a technical specification, pressure-testing assumptions, mapping the affected systems, and making the design decisions that give the work direction. That specification becomes the shared map for the work, carrying context through task planning, implementation, testing, review, deployment, and feedback from the live system.\r\n\r\nThe agent helps with the what: tracing how the system works, surfacing questions, drafting tasks, and generating code and tests. I own the why: interpreting business intent, challenging assumptions, making and communicating tradeoffs, choosing the architecture, recognizing when technically valid code does not fit the system, and deciding when the evidence is strong enough to ship. I used this approach to take an enterprise feature from business ask to production pilot in eight weeks, with a projected multimillion-dollar impact.\r\n\r\nIn this session, I’ll walk through that lifecycle and show where I let the agent run, where I slow it down, and where I refuse to hand off the decision. In AI-assisted development, judgment, critical thinking, and communication become engineering controls. This session is for software engineers who want to move faster with AI without giving up ownership of the result.\r\n\r\nAttendees will learn how to:\r\n\r\n- Translate business intent into a technical specification that both engineers and agents can follow\r\n- Challenge AI output that satisfies the ticket but misses the real problem\r\n- Communicate tradeoffs and define human checkpoints for architecture, verification, observability, and post-release learning",
+        "startsAt": null,
+        "endsAt": null,
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "8dfe596b-22ae-422b-8b4a-b71ddceea4d7",
+            "name": "Zrybea Whitfield"
+          }
+        ],
+        "categories": [
+          {
+            "id": 139840,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 507384,
+                "name": "Soft Skills in an AI Era"
+              }
+            ],
+            "sort": 0
+          }
+        ],
+        "roomId": null,
+        "room": null,
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": false
+      },
+      {
+        "questionAnswers": [],
+        "id": "1336764",
+        "title": "The AI Incident Postmortem: Reconstructing Decisions in Java Systems",
+        "description": "Traditional postmortems compare code, configuration, and deployment versions. AI-enabled Java services add prompts, model routes, retrieval data, evaluation baselines, and inference settings. An incident can therefore begin without a conventional deployment.\r\n\r\nThis session turns AI incident response into a reconstruction problem. It presents an event timeline that joins change provenance, request context, retrieval selections, policy decisions, traces, logs, and JVM runtime signals. We will examine retries, asynchronous work, sampled telemetry, and provider failures, then show how an investigator can form and test competing hypotheses without confusing a plausible correlation with a cause. The examples are vendor-neutral and use concepts available to ordinary Java services.\r\n\r\n### Takeaways\r\n\r\n- An incident evidence map that joins release provenance, requests, retrieval, policy, output handling, and side effects.\r\n- A hypothesis-led workflow for distinguishing a likely correlation from a supported cause.\r\n- Practical guidance for handling retries, queue delays, sampled telemetry, and missing runtime signals.\r\n- Postmortem and delivery checks that make the next AI incident faster to investigate.\r\n\r\n### Audience\r\n\r\n- SREs and incident responders investigating unexpected production behaviour.\r\n- Java, platform, and AI engineers who own prompts, retrieval data, model routes, or runtime configuration.\r\n- Security engineers and technical leads who contribute evidence to postmortems.\r\n- Attendees should understand logs, traces, deployments, and asynchronous service behaviour; no specific AI platform knowledge is required.",
+        "startsAt": null,
+        "endsAt": null,
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "ebbc68f8-2a9d-456c-86e1-7fa3e9a9431f",
+            "name": "Akihiro Nishikawa"
+          }
+        ],
+        "categories": [
+          {
+            "id": 139840,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 507387,
+                "name": "Java & the JVM Ecosystem"
+              }
+            ],
+            "sort": 0
+          }
+        ],
+        "roomId": null,
+        "room": null,
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [],
         "id": "1334149",
         "title": "The Demo Worked. Then Reality Happened: Building AI Inference for the Real World",
         "description": "Getting an AI model to answer a prompt is the easy part. Keeping it useful when multiple users, multi-gigabyte models, limited GPUs and real infrastructure enter the picture is where the engineering begins.\r\n\r\nThis talk follows the evolution of a small three-GPU AI lab from “we have some spare hardware, let’s run some models” into a shared inference platform used by a development team, including the failures that shaped it along the way.\r\n\r\nWe’ll look at what happened when parallel model downloads overwhelmed the network, how fixing one bottleneck exposed the next, and why more GPUs didn’t make problems around model distribution, resource allocation, observability and recovery disappear. We’ll also explore the guardrails needed when an experiment becomes infrastructure that other developers depend on for day-to-day inference.\r\n\r\nThen the models got bigger.\r\n\r\nAs the lab moves from text models toward multimodal inference, local hardware is no longer always enough. We’ll look at the next challenge: extending the same platform onto temporary high-end GPU infrastructure without turning startup time, model caching and cloud costs into the new bottlenecks.\r\n\r\nUsing OpenShift, Kubernetes, vLLM and the surrounding inference ecosystem, we’ll examine what it really takes to move from “the demo works” to AI infrastructure people can actually rely on.\r\n\r\nAttendees will leave with practical patterns for shared inference, model distribution, observability and resource management and a better sense of which AI infrastructure problems more GPUs simply won’t solve.\r\n",
@@ -1622,6 +2130,78 @@
         "status": "Accepted",
         "isInformed": true,
         "isConfirmed": true
+      },
+      {
+        "questionAnswers": [],
+        "id": "1347263",
+        "title": "The New CVE Lifecycle: How LLMs are Breaking and Patching Java Apps",
+        "description": "This session explores the vulnerability lifecycle from an open-source maintainer's perspective.\r\nWatch us triage an (AI)discovered flaw, reproduce it with CI, and use AI to develop and validate a secure patch.\r\nWe then release the fix and map the disclosure through GHSA, CVE, and OSV. \r\nAttendees will learn how these records reach security scanners (Snyk, Dependabot, etc.), and how to build automated workflows to continuously protect dependencies.",
+        "startsAt": null,
+        "endsAt": null,
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "781d5601-1f81-4d31-940c-e54f12b2de6b",
+            "name": "Anthony Dahanne"
+          }
+        ],
+        "categories": [
+          {
+            "id": 139840,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 507383,
+                "name": "Security"
+              }
+            ],
+            "sort": 0
+          }
+        ],
+        "roomId": null,
+        "room": null,
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [],
+        "id": "1343420",
+        "title": "The Receipts Economy: What Actually Gets Engineers Hired When AI Writes the Code",
+        "description": "AI can generate a working CRUD app, a decent README, and a portfolio site in an afternoon. That used to be the proof a developer needed to get hired. It isn't anymore — because every other applicant can generate the exact same proof.\r\n\r\nThis session looks at what's replacing the finished-artifact resume: the evidence trail behind the work. We break down what hiring managers and senior engineers actually look for now — commit history that shows real problem-solving, pull requests that show how someone responds to feedback, decision records that explain why and not just what, and postmortems that show how someone handles being wrong. You'll leave with a concrete framework for building that evidence trail into your existing side projects and open-source contributions, starting with your very next commit.\r\n\r\nThis talk aimed at developers navigating a job market reshaped by AI, and for the engineers and mentors trying to figure out how to evaluate them fairly and or assist them.",
+        "startsAt": null,
+        "endsAt": null,
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "a6ee49ed-a85d-43bd-8677-bced09824b2c",
+            "name": "Nerando Johnson"
+          }
+        ],
+        "categories": [
+          {
+            "id": 139840,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 507384,
+                "name": "Soft Skills in an AI Era"
+              }
+            ],
+            "sort": 0
+          }
+        ],
+        "roomId": null,
+        "room": null,
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": false
       },
       {
         "questionAnswers": [],
@@ -1881,6 +2461,42 @@
       },
       {
         "questionAnswers": [],
+        "id": "1329347",
+        "title": "Trust Me, It Compiles: Putting AI-Generated Java on Trial",
+        "description": "Your coding agent implements a feature and faithfully writes the tests followed by an excited success report. Surprisingly even  Maven agrees. What none of both know is that, the implementation and the tests share the same misunderstanding of the requirement.\r\nIn this session, I will give a coding agent a change request for a Java service and examine what its green build really proves. \r\n\r\nStarting with a simple and plausible implementation, I introduce independent acceptance examples, exercise the service against real dependencies with Testcontainers, and use mutation testing (Pitest) to find assertions that miss the real changes in behavior. Finally I use the result to feed specific failures back to the agent and review the patch.",
+        "startsAt": null,
+        "endsAt": null,
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "b4ec38ee-2a62-40f0-85ab-2b4811d2f380",
+            "name": "Markus Eisele"
+          }
+        ],
+        "categories": [
+          {
+            "id": 139840,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 507397,
+                "name": "AI Developer Tools"
+              }
+            ],
+            "sort": 0
+          }
+        ],
+        "roomId": null,
+        "room": null,
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [],
         "id": "1336118",
         "title": "Unlocking AI: Breaking the Safeguards in Open-Weight Models",
         "description": "Model creators bake safety alignment into open weight models because they do not want to release a personalized Anarchist Cookbook, creating foreseeable harm, public backlash, and legal exposure. Many users want something different: capable models with fewer refusals, fewer restrictions, and less control retained by the developer.\r\n\r\nOnce the weights are downloaded, who gets the final say?\r\n\r\nThis talk follows the craft of model lockpicking. Researchers have shown that refusal behavior is not an unchangeable property of a model. It is produced by internal mechanisms that can be identified, weakened, and sometimes removed while much of the capability remains intact.\r\n\r\nWe will explore the latest research in modifying models to provide less push back or refusals for safety-aligned prompts and what the trade-offs are between refusal reduction and model accuracy.\r\n\r\nThis is not another prompt jailbreaking talk. Prompt attacks try to persuade a model to bend its rules. Model lockpicking changes the model itself.\r\n\r\nCome see how we in the model-cracking community play a cat and mouse game with open weight model makers today, and why safety aligned may describe only the model as it left the factory.",
@@ -1918,6 +2534,82 @@
         "status": "Accepted",
         "isInformed": true,
         "isConfirmed": true
+      },
+      {
+        "questionAnswers": [],
+        "id": "1331714",
+        "title": "What If You Could Just Ask Your Database What's Wrong?",
+        "description": "Odds are, your database is an integral part of your system. What do you do when it goes on the blink?\r\n\r\nIn the past, you started looking at logs and dashboards. Welcome to the era where your database can tell you what's wrong...in plain English.\r\n\r\nFind out as we shake up our own \"Magic 8-Ball\" and hammer our system with random attacks--will the database help us resolve the crisis?",
+        "startsAt": null,
+        "endsAt": null,
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "82c4f6de-eadb-447d-bbce-d188aebc6c5a",
+            "name": "Greg L. Turnquist"
+          },
+          {
+            "id": "a08f2c1e-8b0b-429c-a911-edaa93862e2f",
+            "name": "Felipe Gutierrez Cruz"
+          }
+        ],
+        "categories": [
+          {
+            "id": 139840,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 507397,
+                "name": "AI Developer Tools"
+              }
+            ],
+            "sort": 0
+          }
+        ],
+        "roomId": null,
+        "room": null,
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [],
+        "id": "1334266",
+        "title": "What Testing Can't Prove: An Introduction to Formal Verification for Agentic Code",
+        "description": "AI agents write code and act on their own, and testing alone cannot prove they stay within a specification. This talk is a no-math-required introduction to formal verification: we verify a small piece of agentic code in Lean 4, then apply the same pattern live with AWS Bedrock Automated Reasoning guardrails checking specification compliance. You'll leave with a working start in Lean 4 and a live look at a production-ready example you can adopt directly.",
+        "startsAt": null,
+        "endsAt": null,
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "e02322d4-d2f8-420f-8f04-6cd8af9d88ed",
+            "name": "Sam Dengler"
+          }
+        ],
+        "categories": [
+          {
+            "id": 139840,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 507397,
+                "name": "AI Developer Tools"
+              }
+            ],
+            "sort": 0
+          }
+        ],
+        "roomId": null,
+        "room": null,
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": false
       },
       {
         "questionAnswers": [],
@@ -1978,6 +2670,42 @@
               {
                 "id": 507387,
                 "name": "Java & the JVM Ecosystem"
+              }
+            ],
+            "sort": 0
+          }
+        ],
+        "roomId": null,
+        "room": null,
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [],
+        "id": "1341679",
+        "title": "Where my humans at? How to hire a real life human engineer in the age of AI",
+        "description": "I never thought I'd miss the days of reviewing terribly designed and grammatically lacking resumes for engineers, but in 2026 here I am. AI has offered great efficiencies in hiring - but it's become impossible to differentiate good candidates from bad ones, let alone humans from AI bots. Our hiring pipelines have become AI against AI, and no one is winning. If you've struggled to hire, or even interview, a real person, I invite you to learn from my strategies of how to recruit, filter, and find real people to join your engineering teams. I'll present real ATS data of trying to hire a Principal Engineer in 2026, share tips for helping human candidates punch through the application noise, and present strategies on how to monitor changes in patterns of AI verbiage as they evolve. (looking at you, emdash)",
+        "startsAt": null,
+        "endsAt": null,
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "e5b9e6c6-1477-4b19-8347-06683a7417de",
+            "name": "Jennifer Wadella"
+          }
+        ],
+        "categories": [
+          {
+            "id": 139840,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 507368,
+                "name": "Tech Leadership"
               }
             ],
             "sort": 0
@@ -2126,6 +2854,78 @@
               {
                 "id": 507368,
                 "name": "Tech Leadership"
+              }
+            ],
+            "sort": 0
+          }
+        ],
+        "roomId": null,
+        "room": null,
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [],
+        "id": "1335283",
+        "title": "Your Backlog Is Empty: Product Management for Engineers",
+        "description": "AI is making it easier to turn well-defined work into working software. But delivering faster doesn't help if we're building the wrong things.\r\n\r\nAs AI gets better at building what's on the backlog, engineers need to get better at deciding what belongs on it.\r\n\r\nUsing a real mobile app as a case study, I'll share practical product management tools for setting direction, managing risk, using evidence to make decisions, and measuring whether what you built actually worked.\r\n\r\nLearning outcomes:\r\n* Connect engineering work to a clear product strategy\r\n* Use value, usability, feasibility, and viability to identify the biggest risk\r\n* Use evidence instead of opinion to decide what to build\r\n* Define outcomes that tell you whether what you shipped actually worked",
+        "startsAt": null,
+        "endsAt": null,
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "f3734903-c73a-4470-b707-fee91b93a7e8",
+            "name": "Jodi Jones"
+          }
+        ],
+        "categories": [
+          {
+            "id": 139840,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 507368,
+                "name": "Tech Leadership"
+              }
+            ],
+            "sort": 0
+          }
+        ],
+        "roomId": null,
+        "room": null,
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": true
+      },
+      {
+        "questionAnswers": [],
+        "id": "1325130",
+        "title": "Your Code Never Leaves: Build a Private, Claude Code–Style Coding Agent",
+        "description": "AI coding assistants have become part of everyday development — but for many enterprises, the best tools are off-limits. Sending source code, internal APIs, and project context to an external service is a non-starter when privacy, IP, and compliance are on the line. The result: teams either give up the productivity of agentic coding, or quietly leak sensitive data to get it.\r\n\r\nThis session shows a third path — one where your code never leaves your walls. We'll build an open-source, Claude Code–style coding agent that runs entirely on local or privately hosted LLMs. Using OpenCode, Models-as-a-Service, and a layered guardrail stack, we'll create an assistant that can explore a codebase, propose and apply changes, explain its reasoning, and trigger controlled actions, all under your governance.\r\n\r\nThen we'll pressure-test it. Real enterprise use demands more than a working demo, so we'll wire in the guardrails that make an agent safe to ship: secrets protection, data-leakage detection, unsafe-command blocking, insecure-code scanning, and policy-based action control — and watch them stop a bad action live.\r\n\r\nYou'll leave with a practical, reusable blueprint for a private coding agent that delivers the productivity of modern AI tooling without trading away trust, privacy, or compliance.\r\n\r\nTakeaways:\r\n- A reference architecture for a self-hosted coding agent (LLM + OpenCode + guardrails)\r\n- How to choose and serve local/private models via Models-as-a-Service\r\n- A concrete guardrail checklist for putting an agentic assistant into production safely",
+        "startsAt": null,
+        "endsAt": null,
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "4b82436a-947c-45bb-9d5d-3b94c02c8faa",
+            "name": "Daniel Oh"
+          }
+        ],
+        "categories": [
+          {
+            "id": 139840,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 532911,
+                "name": "Lightning Talks"
               }
             ],
             "sort": 0
