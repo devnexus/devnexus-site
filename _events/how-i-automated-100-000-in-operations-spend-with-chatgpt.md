@@ -33,7 +33,7 @@ liveUrl:
 recordingUrl:
 status: Accepted
 isInformed: true
-isConfirmed: false
+isConfirmed: true
 track: Tech Leadership
 slug: how-i-automated-100-000-in-operations-spend-with-chatgpt
 

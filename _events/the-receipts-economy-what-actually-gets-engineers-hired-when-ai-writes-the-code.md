@@ -35,7 +35,7 @@ liveUrl:
 recordingUrl:
 status: Accepted
 isInformed: true
-isConfirmed: false
+isConfirmed: true
 track: Soft Skills in an AI Era
 slug: the-receipts-economy-what-actually-gets-engineers-hired-when-ai-writes-the-code
 

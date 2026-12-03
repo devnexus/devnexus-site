@@ -37,7 +37,7 @@ liveUrl:
 recordingUrl:
 status: Accepted
 isInformed: true
-isConfirmed: false
+isConfirmed: true
 track: System Design
 slug: beyond-the-app-a-software-engineer-s-guide-to-how-data-engineering-really-works
 

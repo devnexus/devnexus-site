@@ -39,7 +39,7 @@ liveUrl:
 recordingUrl:
 status: Accepted
 isInformed: true
-isConfirmed: false
+isConfirmed: true
 track: Workshop
 slug: beyond-the-prompt-data-engineering-for-ai-powered-applications
 

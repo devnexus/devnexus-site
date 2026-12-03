@@ -47,7 +47,7 @@ liveUrl:
 recordingUrl:
 status: Accepted
 isInformed: true
-isConfirmed: false
+isConfirmed: true
 track: Soft Skills in an AI Era
 slug: the-agent-can-read-the-code-but-only-you-can-read-the-room
 

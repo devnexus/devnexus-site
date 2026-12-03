@@ -18,6 +18,8 @@ isPlenumSession: false
 speakers:
 - id: d1b8a295-be60-4e1f-b30e-4e58bbf1c9b6
   name: Tim Kelly
+- id: d61662a9-ef28-4bb3-b526-b3b1ea1c0c39
+  name: Ricardo Mello
 categories:
 - id: 139840
   name: Track
@@ -31,7 +33,7 @@ liveUrl:
 recordingUrl:
 status: Accepted
 isInformed: true
-isConfirmed: false
+isConfirmed: true
 track: Production AI Engineering
 slug: from-signals-to-decisions-how-ai-agents-help-prevent-fraud-in-real-time
 
