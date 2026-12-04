@@ -44,7 +44,7 @@ questionAnswers:
 - id: 139845
   question: Company Logo
   questionType: File_upload
-  answer: https://sessionize.com/download/craxoz~woJrnRwTVVXKGB4pJZtHiA.png~logo_and_wordmark-color.png
+  answer: https://sessionize.com/download/fdawcepuxtaxweq~woJrnRwTVVXKGB4pJZtHiA.png~logo_and_wordmark-color.png
   sort: 25
   answerExtra: logo_and_wordmark-color.png
 categories: []

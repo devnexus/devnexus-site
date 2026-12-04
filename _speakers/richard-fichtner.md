@@ -50,7 +50,7 @@ questionAnswers:
 - id: 139845
   question: Company Logo
   questionType: File_upload
-  answer: https://sessionize.com/download/izpaijye~GBsGrnLUQwb8GFRG3Nh47y.png~xdev_logo_white_redquadrat.png
+  answer: https://sessionize.com/download/irwampezgarbeqva~GBsGrnLUQwb8GFRG3Nh47y.png~xdev_logo_white_redquadrat.png
   sort: 25
   answerExtra: XDEV_Logo_white_redquadrat.png
 categories: []

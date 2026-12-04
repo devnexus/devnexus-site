@@ -54,7 +54,7 @@ questionAnswers:
 - id: 139845
   question: Company Logo
   questionType: File_upload
-  answer: https://sessionize.com/download/immahyed~XjkExaUkBywDmaqcDRzfUz.png~irhorizontal-lighttext.png
+  answer: https://sessionize.com/download/fbadiuzbedub~XjkExaUkBywDmaqcDRzfUz.png~irhorizontal-lighttext.png
   sort: 25
   answerExtra: irHorizontal-lightText.png
 categories: []

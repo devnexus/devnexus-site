@@ -48,7 +48,7 @@ questionAnswers:
 - id: 139845
   question: Company Logo
   questionType: File_upload
-  answer: https://sessionize.com/download/klahhet~QtSx8zEeSrrxVTR6DNZECk.png~port_logo_black.png
+  answer: https://sessionize.com/download/dzafopvetyarze~QtSx8zEeSrrxVTR6DNZECk.png~port_logo_black.png
   sort: 25
   answerExtra: Port_logo_black.png
 categories: []

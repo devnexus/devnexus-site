@@ -43,7 +43,7 @@ questionAnswers:
 - id: 139845
   question: Company Logo
   questionType: File_upload
-  answer: https://sessionize.com/download/ihyanyep~H82cXP76eU9gEg9P3n6sEk.png~marca-soujava.png
+  answer: https://sessionize.com/download/flasweotsavkelba~H82cXP76eU9gEg9P3n6sEk.png~marca-soujava.png
   sort: 25
   answerExtra: marca-soujava.png
 categories: []

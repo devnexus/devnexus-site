@@ -41,7 +41,7 @@ questionAnswers:
 - id: 139845
   question: Company Logo
   questionType: File_upload
-  answer: https://sessionize.com/download/ijxanor~VhyRe9T7p8in4vGNTGmDQM.png~vistaprint-front-preview-no-s.png
+  answer: https://sessionize.com/download/jxajfeguylafge~VhyRe9T7p8in4vGNTGmDQM.png~vistaprint-front-preview-no-s.png
   sort: 25
   answerExtra: vistaprint-front-preview-no-s.png
 categories: []

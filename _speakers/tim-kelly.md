@@ -44,7 +44,7 @@ questionAnswers:
 - id: 139845
   question: Company Logo
   questionType: File_upload
-  answer: https://sessionize.com/download/ccackerna~BWPKDMMnePpwEyEnEacR8T.png~mongodb-spring-green-press-kit.png
+  answer: https://sessionize.com/download/iupjavkedvaxid~BWPKDMMnePpwEyEnEacR8T.png~mongodb-spring-green-press-kit.png
   sort: 25
   answerExtra: MongoDB Spring Green Press Kit.png
 categories: []

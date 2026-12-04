@@ -49,7 +49,7 @@ questionAnswers:
 - id: 139845
   question: Company Logo
   questionType: File_upload
-  answer: https://sessionize.com/download/mzagdeu~EmSEVvQYoxMri8gULSm6p9.png~refactr-full-logo-transparent-3000-x-3000.png
+  answer: https://sessionize.com/download/culbacuzmerbaz~EmSEVvQYoxMri8gULSm6p9.png~refactr-full-logo-transparent-3000-x-3000.png
   sort: 25
   answerExtra: Refactr full logo-transparent-3000 x 3000.png
 categories: []

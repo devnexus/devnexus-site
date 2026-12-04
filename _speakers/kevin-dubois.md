@@ -44,7 +44,7 @@ questionAnswers:
 - id: 139845
   question: Company Logo
   questionType: File_upload
-  answer: https://sessionize.com/download/scawdeo~XY7C1YVdjM2NWiLMBoEziL.jpg~ibmlogo_current-4243160590.jpg
+  answer: https://sessionize.com/download/cvaipdeoivragte~XY7C1YVdjM2NWiLMBoEziL.jpg~ibmlogo_current-4243160590.jpg
   sort: 25
   answerExtra: IBMLogo_+current-4243160590.jpg
 categories: []

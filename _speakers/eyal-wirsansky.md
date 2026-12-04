@@ -44,7 +44,7 @@ questionAnswers:
 - id: 139845
   question: Company Logo
   questionType: File_upload
-  answer: https://sessionize.com/download/iuhdavke~wVuvVaHYbbxyhLrcn95Dyp.png~aingelz-logo-02.png
+  answer: https://sessionize.com/download/cyaryeprangeykag~wVuvVaHYbbxyhLrcn95Dyp.png~aingelz-logo-02.png
   sort: 25
   answerExtra: aingelz-logo-02.png
 categories: []

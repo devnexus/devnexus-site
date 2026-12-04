@@ -42,7 +42,7 @@ questionAnswers:
 - id: 139845
   question: Company Logo
   questionType: File_upload
-  answer: https://sessionize.com/download/ghafheu~QZb8LeQmm38TdLupdaA6A6.png~6a467afe47b825c1951c96e2_logo-stacked-positive.png
+  answer: https://sessionize.com/download/fdawveywaggefuz~QZb8LeQmm38TdLupdaA6A6.png~6a467afe47b825c1951c96e2_logo-stacked-positive.png
   sort: 25
   answerExtra: 6a467afe47b825c1951c96e2_Logo-Stacked-Positive.png
 categories: []

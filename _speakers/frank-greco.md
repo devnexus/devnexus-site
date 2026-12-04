@@ -43,7 +43,7 @@ questionAnswers:
 - id: 139845
   question: Company Logo
   questionType: File_upload
-  answer: https://sessionize.com/download/ihbajleq~NyWCsytWPC3u1EwViMrC55.png~nyjavasig-logo4-clean-transparent.png
+  answer: https://sessionize.com/download/djakxepdarlethaq~NyWCsytWPC3u1EwViMrC55.png~nyjavasig-logo4-clean-transparent.png
   sort: 25
   answerExtra: NYJavaSIG-logo4-clean-transparent.png
 categories: []

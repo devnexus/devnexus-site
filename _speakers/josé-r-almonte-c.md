@@ -46,7 +46,7 @@ questionAnswers:
 - id: 139845
   question: Company Logo
   questionType: File_upload
-  answer: https://sessionize.com/download/vmagjeq~KuUra2nQurPt9T9opZ39EK.png~logo-dominicana-jug-sin-label.png
+  answer: https://sessionize.com/download/lodcacvelnambe~KuUra2nQurPt9T9opZ39EK.png~logo-dominicana-jug-sin-label.png
   sort: 25
   answerExtra: logo-dominicana-jug-sin-label.png
 categories: []

@@ -46,7 +46,7 @@ questionAnswers:
 - id: 139845
   question: Company Logo
   questionType: File_upload
-  answer: https://sessionize.com/download/imvacqet~SU8mos4oVMNonyFMQMcwXj.png~front-logo-anteater-transparent.png
+  answer: https://sessionize.com/download/fcakuoutdelxaf~SU8mos4oVMNonyFMQMcwXj.png~front-logo-anteater-transparent.png
   sort: 25
   answerExtra: front-logo-anteater-transparent.png
 categories: []

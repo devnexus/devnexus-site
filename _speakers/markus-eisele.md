@@ -41,7 +41,7 @@ questionAnswers:
 - id: 139845
   question: Company Logo
   questionType: File_upload
-  answer: https://sessionize.com/download/tsarpeh~TNj7eij4VCgimtMqLaJBJw.gif~ibm_logor_pos_rgb.gif
+  answer: https://sessionize.com/download/iclarneqwahyebra~TNj7eij4VCgimtMqLaJBJw.gif~ibm_logor_pos_rgb.gif
   sort: 25
   answerExtra: IBM_logo®_pos_RGB.gif
 categories: []

@@ -48,7 +48,7 @@ questionAnswers:
 - id: 139845
   question: Company Logo
   questionType: File_upload
-  answer: https://sessionize.com/download/zlaiwo~UvhCb52qeYPFmUMwe2zs7x.webp~ippon.webp
+  answer: https://sessionize.com/download/iirmaiuohbeqxa~UvhCb52qeYPFmUMwe2zs7x.webp~ippon.webp
   sort: 25
   answerExtra: ippon.webp
 categories: []

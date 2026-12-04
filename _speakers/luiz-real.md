@@ -46,7 +46,7 @@ questionAnswers:
 - id: 139845
   question: Company Logo
   questionType: File_upload
-  answer: https://sessionize.com/download/iqkafwec~piXwwGqpEAQCJKZvPcyQ6z.svg~arkana.svg
+  answer: https://sessionize.com/download/dwamfeohwagxexya~piXwwGqpEAQCJKZvPcyQ6z.svg~arkana.svg
   sort: 25
   answerExtra: arkana.svg
 categories: []

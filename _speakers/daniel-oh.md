@@ -40,7 +40,7 @@ questionAnswers:
 - id: 139845
   question: Company Logo
   questionType: File_upload
-  answer: https://sessionize.com/download/iyqaomje~DVS2FQGfMGwK37AzLhEKwd.png~ibm_png19658.png
+  answer: https://sessionize.com/download/qismazgenhavle~DVS2FQGfMGwK37AzLhEKwd.png~ibm_png19658.png
   sort: 25
   answerExtra: ibm_PNG19658.png
 categories: []

@@ -41,7 +41,7 @@ questionAnswers:
 - id: 139845
   question: Company Logo
   questionType: File_upload
-  answer: https://sessionize.com/download/ortavwe~Q4m7GzH5dxx7yrFy8fM7iD.png~miles.png
+  answer: https://sessionize.com/download/fcabitiikxefqa~Q4m7GzH5dxx7yrFy8fM7iD.png~miles.png
   sort: 25
   answerExtra: miles.png
 categories: []

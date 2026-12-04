@@ -47,7 +47,7 @@ questionAnswers:
 - id: 139845
   question: Company Logo
   questionType: File_upload
-  answer: https://sessionize.com/download/ijqarcey~rpMHCf68Vnp4ASVucRqX2X.jpg~profile-picture-1.jpg
+  answer: https://sessionize.com/download/dyaduyheqhanfek~rpMHCf68Vnp4ASVucRqX2X.jpg~profile-picture-1.jpg
   sort: 25
   answerExtra: Profile Picture – 1.jpg
 categories: []

@@ -44,7 +44,7 @@ questionAnswers:
 - id: 139845
   question: Company Logo
   questionType: File_upload
-  answer: https://sessionize.com/download/ifgaizde~sL3cVPMhiXbjHLYCmhf7dt.png~docker-2048-3210099296.png
+  answer: https://sessionize.com/download/iiqfajzegkacoo~sL3cVPMhiXbjHLYCmhf7dt.png~docker-2048-3210099296.png
   sort: 25
   answerExtra: docker-2048-3210099296.png
 categories: []

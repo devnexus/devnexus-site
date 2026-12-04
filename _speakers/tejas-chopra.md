@@ -49,7 +49,7 @@ questionAnswers:
 - id: 139845
   question: Company Logo
   questionType: File_upload
-  answer: https://sessionize.com/download/lmaukde~TYG5FZq34o5wzgnjqtyq74.png~headroom-square-1.png
+  answer: https://sessionize.com/download/cvaiqkegotpahne~TYG5FZq34o5wzgnjqtyq74.png~headroom-square-1.png
   sort: 25
   answerExtra: headroom-square (1).png
 categories: []

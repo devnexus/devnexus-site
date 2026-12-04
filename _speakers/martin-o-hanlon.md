@@ -42,7 +42,7 @@ questionAnswers:
 - id: 139845
   question: Company Logo
   questionType: File_upload
-  answer: https://sessionize.com/download/vsangek~KuQzDmwrqz4NXwsxsCgW1C.png~logo-fullcolor-rgb-transbg.png
+  answer: https://sessionize.com/download/igwaxjeksawledda~KuQzDmwrqz4NXwsxsCgW1C.png~logo-fullcolor-rgb-transbg.png
   sort: 25
   answerExtra: logo-fullcolor-RGB-transBG.png
 categories: []

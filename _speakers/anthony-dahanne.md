@@ -43,7 +43,7 @@ questionAnswers:
 - id: 139845
   question: Company Logo
   questionType: File_upload
-  answer: https://sessionize.com/download/ihtakpew~9UDUUize6c3YrJEGxytr4n.png~herodevs-gradient-light-mode.png
+  answer: https://sessionize.com/download/dgabpeblalteizda~9UDUUize6c3YrJEGxytr4n.png~herodevs-gradient-light-mode.png
   sort: 25
   answerExtra: HeroDevs-Gradient-Light Mode.png
 categories: []

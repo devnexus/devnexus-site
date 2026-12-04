@@ -44,7 +44,7 @@ questionAnswers:
 - id: 139845
   question: Company Logo
   questionType: File_upload
-  answer: https://sessionize.com/download/sralceb~Bj1cDJijzTTqpVLiF3Zs53.png~jetbrains.png
+  answer: https://sessionize.com/download/cbabxevzapzeupla~Bj1cDJijzTTqpVLiF3Zs53.png~jetbrains.png
   sort: 25
   answerExtra: jetbrains.png
 categories: []

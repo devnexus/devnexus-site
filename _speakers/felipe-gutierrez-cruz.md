@@ -49,7 +49,7 @@ questionAnswers:
 - id: 139845
   question: Company Logo
   questionType: File_upload
-  answer: https://sessionize.com/download/ycarvep~3iM3j8P5zAX5G4dMf4XSAg.svg~cockroachlabs-symbol.svg
+  answer: https://sessionize.com/download/dsapwebmamyexyal~3iM3j8P5zAX5G4dMf4XSAg.svg~cockroachlabs-symbol.svg
   sort: 25
   answerExtra: cockroachlabs-symbol.svg
 categories: []
