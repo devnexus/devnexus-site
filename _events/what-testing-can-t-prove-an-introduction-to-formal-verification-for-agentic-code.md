@@ -29,7 +29,7 @@ liveUrl:
 recordingUrl:
 status: Accepted
 isInformed: true
-isConfirmed: false
+isConfirmed: true
 track: AI Developer Tools
 slug: what-testing-can-t-prove-an-introduction-to-formal-verification-for-agentic-code
 
