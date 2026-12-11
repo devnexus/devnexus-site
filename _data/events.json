@@ -5,6 +5,42 @@
     "sessions": [
       {
         "questionAnswers": [],
+        "id": "1347021",
+        "title": "1001 Vulnerability Reports: Scaling Security Response When AI Finds the Bugs",
+        "description": "Automated and AI-powered security tools are producing more vulnerability findings than teams have ever had to handle. How do you tell real vulnerabilities from noise, collapse the duplicates, work with your security team, and build and test a fix you can't make public yet?\r\n\r\nIn April 2026, the Spring team faced exactly this at scale: the 35 maintainers behind Spring Boot, Spring Security, and 54 other projects received hundreds of reports, many found by AI and several rated Critical.\r\n\r\nAs a Spring Security committer, I built a pipeline to keep up. We'll walk through it stage by stage: triaging reports to decide what is actually a vulnerability, collapsing duplicates, crowdsourcing security ratings and reviews, running variant analysis to find similar bugs before someone else does, and reviewing each fix for completeness. Throughout, we'll see how to keep an embargoed fix private while it's tested, backported, and merged across every supported branch, the same problem your team faces whenever a fix can't land until it's ready to ship.\r\n\r\nFinally, we'll take on the question everyone asks: should AI write the security fix? You'll leave with a pipeline you can adapt to the findings piling up against your own applications.",
+        "startsAt": null,
+        "endsAt": null,
+        "isServiceSession": false,
+        "isPlenumSession": false,
+        "speakers": [
+          {
+            "id": "feba8c56-4b68-41e6-8d2d-b2324a5e18c8",
+            "name": "Josh Cummings"
+          }
+        ],
+        "categories": [
+          {
+            "id": 139840,
+            "name": "Track",
+            "categoryItems": [
+              {
+                "id": 507383,
+                "name": "Security"
+              }
+            ],
+            "sort": 0
+          }
+        ],
+        "roomId": null,
+        "room": null,
+        "liveUrl": null,
+        "recordingUrl": null,
+        "status": "Accepted",
+        "isInformed": true,
+        "isConfirmed": false
+      },
+      {
+        "questionAnswers": [],
         "id": "1347778",
         "title": "7 Ways You Can Build an Amazing Dev Career in the AI Era",
         "description": "Are you also wondering where you fit in all of this?\r\n\r\nEvery day, you are bombarded with claims that AI will transform software development. Is this an unprecedented opportunity or an existential threat?\r\n\r\nAfter more than 30 years in the software industry, I've seen technologies create opportunities, destroy opportunities, and completely reshape careers.\r\n\r\nYet... there are always professionals who seem to thrive regardless of the changes happening around them.\r\n\r\nWhy do some become more valuable... while others struggle?\r\n\r\nIn this interactive presentation, you'll face the myths around AI head-on and explore why some developers create more opportunities for themselves in the age of AI... while others are left afraid and scrambling to keep up.\r\n\r\nYou'll look beyond the headlines and discover the skills, behaviors, and decisions that continue to create opportunities... even during times of massive technological change.\r\n\r\nBecause the future may belong to those who understand something deeper than technology itself...",
