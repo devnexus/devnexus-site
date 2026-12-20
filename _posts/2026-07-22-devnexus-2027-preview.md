@@ -120,4 +120,4 @@ Across ten tracks and more than 100 sessions, we want to help attendees answer p
 
 We will continue to make Devnexus a place where developers can learn directly from experienced practitioners, see technologies demonstrated in real applications and have honest conversations about what is and is not working
 
-Devnexus 2027 takes place April 5–7 at the Georgia World Congress Center in AtlantaWrite your content here using either markdown or html
+Devnexus 2027 takes place March 29-31 at the Georgia World Congress Center in Atlanta.
