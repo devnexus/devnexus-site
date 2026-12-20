@@ -1,7 +1,7 @@
 ---
 _schema: default
 layout: post-article
-title: Title for post and slugWhy You Should Spend an Extra Day at Devnexus
+title: Why You Should Spend an Extra Day at Devnexus
 img: /assets/images/hands-on-developer-training-at-devnexus.png
 ---
 # **Why You Should Spend an Extra Day at Devnexus**
