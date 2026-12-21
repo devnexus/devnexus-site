@@ -2653,42 +2653,6 @@
       },
       {
         "questionAnswers": [],
-        "id": "1334212",
-        "title": "What’s that? How an Agent & Context Graph analyzed a message stream",
-        "description": "Message streams are the backbone of information flow; from system logs and customer call histories to my message group with my oldest friends.\r\n\r\nCommunication, messaging, and memory is a complicated place. How are you supposed to make sense of it all?\r\n\r\nIn this hands-on talk, you will see how I used graphs and AI to summarise the complex streams of messages I get in my odd titled friends WhatsApp group.\r\n",
-        "startsAt": null,
-        "endsAt": null,
-        "isServiceSession": false,
-        "isPlenumSession": false,
-        "speakers": [
-          {
-            "id": "b54413d3-3e42-4a87-b9f3-e1824258d548",
-            "name": "Martin O'Hanlon"
-          }
-        ],
-        "categories": [
-          {
-            "id": 139840,
-            "name": "Track",
-            "categoryItems": [
-              {
-                "id": 507386,
-                "name": "Building AI-Native Applications"
-              }
-            ],
-            "sort": 0
-          }
-        ],
-        "roomId": null,
-        "room": null,
-        "liveUrl": null,
-        "recordingUrl": null,
-        "status": "Accepted",
-        "isInformed": true,
-        "isConfirmed": false
-      },
-      {
-        "questionAnswers": [],
         "id": "1342515",
         "title": "When Garbage Collection Becomes an Availability Incident",
         "description": "Abstract: \r\n\r\nGarbage collection is supposed to be invisible, the JVM quietly cleaning up while your service does the real work. Until the day it isn't.\r\n\r\nWhen our production Java service's dataset grew 10x almost overnight, GC stopped being a latency nuisance and became an availability incident. Hosts started shedding live write traffic. Heap dumps told a surprising story. And some of the worst culprits were hiding in places no one thought to look.\r\n\r\nThis talk is the story of how we brought that service back from the edge, from JVM flags all the way down to the JDK itself. You'll see how to find what's really driving GC pressure, why the metric most teams chase is the wrong one, and which fixes paid off far more than expected. Walk away with a practical playbook for the day GC becomes your outage.\r\n\r\n\r\nElevator Pitch:\r\n\r\nThis talk is based on a real production incident I led the resolution of at LinkedIn. A Java metadata service's dataset grew 11x (17K to 200K+ records per region), and GC pressure escalated until host-level overload protection began dropping live write traffic. Heap dumps showed 93% of the heap was garbage.\r\n\r\nThe talk covers the full diagnosis and fix: JFR and heap-dump analysis, G1 humongous objects forcing mixed GCs, a 1GB+ framework header cache (over 40% of used heap), per-request object re-materialization fixed with identity-based caching, replacing a memory-heavy JSON library, OOM kills traced to native memory fragmentation and fixed with an allocator switch, and a major JDK upgrade.\r\n\r\nResults: GC overload events and dropped-traffic incidents went to zero, peak GC health score rose from ~10 to 90+, and the JDK upgrade alone cut total GC pause time ~24% and p99 latency ~42%.\r\n\r\nAttendees leave with a multi step, battle-tested playbook for treating GC as an availability concern rather than a tuning exercise. The talk is aimed at intermediate-to-advanced Java developers and SREs running data-heavy services.\r\n",
